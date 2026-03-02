@@ -1,0 +1,548 @@
+/* ============================================
+   Physics Wiki - Wikipedia-Style Static Site
+   Pure CSS, no preprocessors
+   ============================================ */
+
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-primary: #f8f9fa;
+  --bg-white: #ffffff;
+  --bg-infobox: #f0f4f8;
+  --border-color: #a2a9b1;
+  --border-light: #c8ccd1;
+  --text-primary: #202122;
+  --text-secondary: #54595d;
+  --text-muted: #72777d;
+  --link-color: #0645ad;
+  --link-visited: #0b0080;
+  --link-hover: #663399;
+  --accent-blue: #3366cc;
+  --accent-header: #e8ecf1;
+  --toc-bg: #f8f9fa;
+  --sidebar-width: 220px;
+  --content-max: 960px;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+}
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+a:visited {
+  color: var(--link-visited);
+}
+
+a:hover {
+  text-decoration: underline;
+  color: var(--link-hover);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ============================================
+   Layout: Top Banner + Sidebar + Content
+   ============================================ */
+
+.site-banner {
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border-light);
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-banner__logo {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--text-primary);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.site-banner__logo:hover {
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.site-banner__logo:visited {
+  color: var(--text-primary);
+}
+
+.site-banner__tagline {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.site-banner__nav {
+  display: flex;
+  gap: 20px;
+}
+
+.site-banner__nav a {
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 4px 0;
+}
+
+.page-wrapper {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: calc(100vh - 60px);
+}
+
+/* Sidebar */
+.sidebar {
+  width: var(--sidebar-width);
+  background: var(--bg-white);
+  border-right: 1px solid var(--border-light);
+  padding: 20px 16px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 52px;
+  height: calc(100vh - 52px);
+  overflow-y: auto;
+}
+
+.sidebar__section {
+  margin-bottom: 24px;
+}
+
+.sidebar__heading {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.sidebar__list {
+  list-style: none;
+}
+
+.sidebar__list li {
+  margin-bottom: 2px;
+}
+
+.sidebar__list a {
+  display: block;
+  padding: 4px 8px;
+  font-size: 0.85rem;
+  border-radius: 3px;
+  color: var(--text-primary);
+}
+
+.sidebar__list a:visited {
+  color: var(--text-primary);
+}
+
+.sidebar__list a:hover {
+  background: var(--bg-infobox);
+  text-decoration: none;
+}
+
+.sidebar__list a.active {
+  background: var(--accent-header);
+  font-weight: 600;
+}
+
+/* Main Content */
+.content {
+  flex: 1;
+  background: var(--bg-white);
+  padding: 24px 32px 60px;
+  max-width: var(--content-max);
+  min-width: 0;
+}
+
+/* ============================================
+   Article Typography
+   ============================================ */
+
+.article-title {
+  font-family: var(--font-serif);
+  font-size: 1.95rem;
+  font-weight: 400;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+}
+
+.content h2 {
+  font-family: var(--font-sans);
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 4px;
+  margin: 28px 0 12px;
+}
+
+.content h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 20px 0 8px;
+}
+
+.content h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 16px 0 6px;
+}
+
+.content p {
+  margin-bottom: 12px;
+  text-align: justify;
+}
+
+.content ul, .content ol {
+  margin: 8px 0 12px 24px;
+}
+
+.content li {
+  margin-bottom: 4px;
+}
+
+.content blockquote {
+  border-left: 3px solid var(--accent-blue);
+  margin: 16px 0;
+  padding: 8px 16px;
+  background: var(--toc-bg);
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+/* ============================================
+   Infobox (Wikipedia-style right float)
+   ============================================ */
+
+.infobox {
+  float: right;
+  width: 280px;
+  margin: 0 0 16px 20px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-infobox);
+  font-size: 0.85rem;
+  border-collapse: collapse;
+}
+
+.infobox__title {
+  background: var(--accent-header);
+  text-align: center;
+  font-weight: 700;
+  padding: 8px 12px;
+  font-size: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.infobox__image {
+  text-align: center;
+  padding: 10px;
+  background: #fff;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.infobox__image img {
+  max-width: 240px;
+  border-radius: 2px;
+}
+
+.infobox__caption {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  font-style: italic;
+}
+
+.infobox__row {
+  display: flex;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.infobox__label {
+  flex: 0 0 40%;
+  padding: 6px 10px;
+  font-weight: 600;
+  background: rgba(0,0,0,0.02);
+  border-right: 1px solid var(--border-light);
+}
+
+.infobox__value {
+  flex: 1;
+  padding: 6px 10px;
+}
+
+/* ============================================
+   Table of Contents
+   ============================================ */
+
+.toc {
+  background: var(--toc-bg);
+  border: 1px solid var(--border-light);
+  padding: 12px 16px;
+  margin: 0 0 20px;
+  display: inline-block;
+  min-width: 220px;
+  max-width: 400px;
+}
+
+.toc__heading {
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.toc__list {
+  list-style: none;
+  counter-reset: toc-counter;
+}
+
+.toc__list li {
+  counter-increment: toc-counter;
+  margin-bottom: 3px;
+}
+
+.toc__list li::before {
+  content: counter(toc-counter) " ";
+  font-weight: 600;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.toc__list a {
+  font-size: 0.85rem;
+}
+
+.toc__sublist {
+  list-style: none;
+  margin-left: 18px;
+  counter-reset: toc-sub;
+}
+
+.toc__sublist li {
+  counter-increment: toc-sub;
+}
+
+.toc__sublist li::before {
+  content: counter(toc-counter) "." counter(toc-sub) " ";
+}
+
+/* ============================================
+   Equations / Math Display
+   ============================================ */
+
+.equation {
+  display: block;
+  text-align: center;
+  margin: 16px 0;
+  padding: 12px;
+  background: var(--toc-bg);
+  border: 1px solid var(--border-light);
+  border-radius: 3px;
+  font-family: 'Cambria Math', 'Latin Modern Math', Georgia, serif;
+  font-size: 1.15rem;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  overflow-x: auto;
+}
+
+.equation var {
+  font-style: italic;
+}
+
+/* ============================================
+   Figures
+   ============================================ */
+
+.figure {
+  margin: 16px 0;
+  text-align: center;
+}
+
+.figure--right {
+  float: right;
+  margin: 0 0 12px 20px;
+  max-width: 300px;
+}
+
+.figure--left {
+  float: left;
+  margin: 0 20px 12px 0;
+  max-width: 300px;
+}
+
+.figure img {
+  border: 1px solid var(--border-light);
+  border-radius: 2px;
+}
+
+.figure__caption {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  font-style: italic;
+}
+
+/* ============================================
+   See Also / References / Footer sections
+   ============================================ */
+
+.see-also-list {
+  columns: 2;
+  column-gap: 32px;
+  list-style: disc;
+  margin-left: 20px;
+}
+
+.references {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.references ol {
+  margin-left: 20px;
+}
+
+.references li {
+  margin-bottom: 6px;
+}
+
+.ref-tag {
+  vertical-align: super;
+  font-size: 0.7em;
+  color: var(--link-color);
+  cursor: help;
+}
+
+/* ============================================
+   Footer
+   ============================================ */
+
+.site-footer {
+  background: var(--bg-white);
+  border-top: 1px solid var(--border-light);
+  text-align: center;
+  padding: 16px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* ============================================
+   Disambiguation / Hatnotes
+   ============================================ */
+
+.hatnote {
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  padding: 4px 0 12px;
+  border-bottom: none;
+}
+
+/* ============================================
+   Clearfix
+   ============================================ */
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+
+@media (max-width: 860px) {
+  .page-wrapper {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    position: static;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--border-light);
+    padding: 12px 16px;
+  }
+
+  .sidebar__section {
+    margin-bottom: 12px;
+  }
+
+  .sidebar__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .content {
+    padding: 16px;
+  }
+
+  .infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 16px 0;
+  }
+
+  .see-also-list {
+    columns: 1;
+  }
+
+  .site-banner__tagline {
+    display: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .site-banner__nav {
+    gap: 10px;
+  }
+
+  .site-banner__nav a {
+    font-size: 0.78rem;
+  }
+
+  .article-title {
+    font-size: 1.5rem;
+  }
+}

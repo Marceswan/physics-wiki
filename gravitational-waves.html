@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gravitational Waves - Physics Wiki</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-banner">
+    <div>
+      <a href="index.html" class="site-banner__logo">&#9883; Physics Wiki</a>
+      <span class="site-banner__tagline">The open encyclopedia of physics</span>
+    </div>
+    <nav class="site-banner__nav">
+      <a href="black-holes.html">Black Holes</a>
+      <a href="quantum-mechanics.html">Quantum Mechanics</a>
+      <a href="gravity.html">Gravity</a>
+    </nav>
+  </header>
+
+  <div class="page-wrapper">
+    <aside class="sidebar">
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Cosmology &amp; Astrophysics</div>
+        <ul class="sidebar__list">
+          <li><a href="black-holes.html">Black Holes</a></li>
+          <li><a href="neutron-stars.html">Neutron Stars</a></li>
+          <li><a href="hawking-radiation.html">Hawking Radiation</a></li>
+          <li><a href="black-hole-thermodynamics.html">Black Hole Thermodynamics</a></li>
+          <li><a href="wormholes.html">Wormholes</a></li>
+          <li><a href="big-bang.html">The Big Bang</a></li>
+          <li><a href="cosmology.html">Cosmology</a></li>
+          <li><a href="cosmic-microwave-background.html">Cosmic Microwave Background</a></li>
+          <li><a href="dark-matter.html">Dark Matter</a></li>
+          <li><a href="dark-energy.html">Dark Energy</a></li>
+        </ul>
+      </div>
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Quantum Physics</div>
+        <ul class="sidebar__list">
+          <li><a href="quantum-mechanics.html">Quantum Mechanics</a></li>
+          <li><a href="quantum-entanglement.html">Quantum Entanglement</a></li>
+          <li><a href="quantum-tunneling.html">Quantum Tunneling</a></li>
+          <li><a href="wave-particle-duality.html">Wave-Particle Duality</a></li>
+          <li><a href="uncertainty-principle.html">Uncertainty Principle</a></li>
+          <li><a href="schrodinger-equation.html">Schr&ouml;dinger Equation</a></li>
+          <li><a href="quantum-field-theory.html">Quantum Field Theory</a></li>
+          <li><a href="quantum-chromodynamics.html">Quantum Chromodynamics</a></li>
+          <li><a href="quantum-computing.html">Quantum Computing</a></li>
+        </ul>
+      </div>
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Gravity &amp; Relativity</div>
+        <ul class="sidebar__list">
+          <li><a href="gravity.html">Gravity</a></li>
+          <li><a href="general-relativity.html">General Relativity</a></li>
+          <li><a href="special-relativity.html">Special Relativity</a></li>
+          <li><a href="spacetime.html">Spacetime</a></li>
+          <li><a href="time-dilation.html">Time Dilation</a></li>
+          <li><a href="gravitational-waves.html" class="active">Gravitational Waves</a></li>
+        </ul>
+      </div>
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Particles &amp; Forces</div>
+        <ul class="sidebar__list">
+          <li><a href="standard-model.html">The Standard Model</a></li>
+          <li><a href="particle-physics.html">Particle Physics</a></li>
+          <li><a href="nuclear-physics.html">Nuclear Physics</a></li>
+          <li><a href="electromagnetism.html">Electromagnetism</a></li>
+          <li><a href="string-theory.html">String Theory</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="content">
+      <h1 class="article-title">Gravitational Waves</h1>
+
+      <div class="infobox">
+        <div class="infobox__title">Gravitational Waves</div>
+        <table>
+          <tr><th>Predicted by</th><td>Albert Einstein, 1916</td></tr>
+          <tr><th>First direct detection</th><td>LIGO, September 14, 2015 (GW150914)</td></tr>
+          <tr><th>Source of first detection</th><td>Binary black hole merger (~1.3 billion light-years)</td></tr>
+          <tr><th>Nobel Prize</th><td>Weiss, Barish, Thorne (2017)</td></tr>
+          <tr><th>Propagation speed</th><td>Speed of light, c</td></tr>
+          <tr><th>Spin</th><td>2 (tensor, two polarizations)</td></tr>
+          <tr><th>Strain amplitude GW150914</th><td>h &asymp; 10<sup>&minus;21</sup></td></tr>
+          <tr><th>Active detectors</th><td>LIGO (USA), Virgo (Italy), KAGRA (Japan)</td></tr>
+        </table>
+      </div>
+
+      <p>
+        <strong>Gravitational waves</strong> are ripples in the fabric of <a href="spacetime.html">spacetime</a> caused by accelerating masses. Predicted by Albert Einstein's theory of <a href="general-relativity.html">general relativity</a> in 1916, they propagate at the speed of light, carry energy and angular momentum away from their sources, and cause a characteristic pattern of stretching and squeezing of space as they pass. After a century of searching, gravitational waves were directly detected for the first time on September 14, 2015, by the Laser Interferometer Gravitational-Wave Observatory (LIGO), opening a fundamentally new observational window on the universe.
+      </p>
+      <p>
+        The detection of gravitational waves represents one of the most significant scientific achievements of the 21st century. It confirmed a key prediction of general relativity, demonstrated the existence of binary black hole systems, and inaugurated the era of gravitational-wave astronomy. Combined with observations across the electromagnetic spectrum and neutrino astronomy, gravitational-wave detections enable a new paradigm of multi-messenger astronomy, allowing astrophysicists to study some of the universe's most extreme and energetic phenomena with unprecedented completeness.
+      </p>
+
+      <div class="toc">
+        <div class="toc__title">Contents</div>
+        <ol class="toc__list">
+          <li><a href="#linearized-gravity">Linearized Gravity and Wave Solutions</a></li>
+          <li><a href="#polarizations">Polarizations and Effects on Matter</a></li>
+          <li><a href="#quadrupole-formula">The Quadrupole Formula and Energy Radiation</a></li>
+          <li><a href="#sources">Astrophysical Sources</a></li>
+          <li><a href="#binary-mergers">Binary Mergers: Inspiral, Merger, and Ringdown</a></li>
+          <li><a href="#ligo-virgo">LIGO, Virgo, and Detection Technology</a></li>
+          <li><a href="#observations">Key Observations and Discoveries</a></li>
+          <li><a href="#stochastic-background">Stochastic Gravitational Wave Background</a></li>
+          <li><a href="#pulsar-timing">Pulsar Timing Arrays</a></li>
+          <li><a href="#multi-messenger">Multi-Messenger Astronomy</a></li>
+          <li><a href="#future-detectors">Future Detectors</a></li>
+          <li><a href="#see-also">See Also</a></li>
+          <li><a href="#references">References</a></li>
+        </ol>
+      </div>
+
+      <h2 id="linearized-gravity">Linearized Gravity and Wave Solutions</h2>
+      <p>
+        Gravitational waves emerge naturally from Einstein's field equations of general relativity when one considers small perturbations of flat spacetime. The metric tensor g<sub>&mu;&nu;</sub>, which encodes the geometry of spacetime, is written as the flat Minkowski metric &eta;<sub>&mu;&nu;</sub> plus a small perturbation h<sub>&mu;&nu;</sub>:
+      </p>
+      <span class="equation">
+        g<sub>&mu;&nu;</sub> = &eta;<sub>&mu;&nu;</sub> + h<sub>&mu;&nu;</sub>, &nbsp; |h<sub>&mu;&nu;</sub>| &laquo; 1
+      </span>
+      <p>
+        Substituting this into the Einstein field equations G<sub>&mu;&nu;</sub> = 8&pi;G/c<sup>4</sup> T<sub>&mu;&nu;</sub> and keeping only terms linear in h<sub>&mu;&nu;</sub>, one obtains the linearized Einstein equations. Choosing the transverse-traceless (TT) gauge (also called the radiation gauge), which exploits the gauge freedom of linearized gravity to simplify the equations, the linearized field equations reduce to:
+      </p>
+      <span class="equation">
+        &#9633; h<sup>TT</sup><sub>&mu;&nu;</sub> = &minus;16&pi;G/c<sup>4</sup> T<sub>&mu;&nu;</sub>
+      </span>
+      <p>
+        Here &#9633; = &minus;(1/c<sup>2</sup>)&part;<sup>2</sup>/&part;t<sup>2</sup> + &nabla;<sup>2</sup> is the d'Alembertian wave operator. In vacuum (T<sub>&mu;&nu;</sub> = 0), this becomes the wave equation &#9633;h<sup>TT</sup><sub>&mu;&nu;</sub> = 0, admitting solutions that propagate at the speed of light. This confirms that gravitational waves travel at c, as was confirmed observationally by the nearly simultaneous detection of gravitational waves and gamma rays from the neutron star merger GW170817 (with the gamma rays arriving 1.74 seconds after the gravitational waves, consistent with both traveling at c given the astrophysical uncertainties).
+      </p>
+      <p>
+        A plane gravitational wave propagating in the z-direction has only two independent components in the TT gauge: h<sub>+</sub> (h-plus) and h<sub>&times;</sub> (h-cross). These correspond to the two independent polarization states of gravitational waves. The metric perturbation takes the form:
+      </p>
+      <span class="equation">
+        h<sup>TT</sup><sub>&mu;&nu;</sub> = (h<sub>+</sub> e<sup>+</sup><sub>&mu;&nu;</sub> + h<sub>&times;</sub> e<sup>&times;</sup><sub>&mu;&nu;</sub>) cos(&omega;t &minus; kz)
+      </span>
+      <p>
+        where e<sup>+</sup><sub>&mu;&nu;</sub> and e<sup>&times;</sup><sub>&mu;&nu;</sub> are the two polarization tensors, and &omega; = kc is the angular frequency of the wave. The dimensionless amplitude h (the strain) is typically expressed as h = &delta;L/L, the fractional change in length between two test masses induced by the wave. For GW150914, the peak strain reaching Earth was approximately h &asymp; 10<sup>&minus;21</sup>, meaning a 4 km detector arm was displaced by less than 10<sup>&minus;18</sup> m &mdash; about one-thousandth the diameter of a proton.
+      </p>
+
+      <h2 id="polarizations">Polarizations and Effects on Matter</h2>
+      <p>
+        The two polarizations of gravitational waves have distinctly different effects on a ring of free test particles. The plus polarization h<sub>+</sub> causes the ring to alternately stretch in the x-direction while compressing in the y-direction, then vice versa, as the wave passes. The cross polarization h<sub>&times;</sub> causes the same pattern but rotated by 45 degrees. This tidal pattern is characteristic of tensor waves and distinguishes gravitational waves from scalar or vector waves.
+      </p>
+      <p>
+        This tidal stretching and squeezing is the physical mechanism by which gravitational wave detectors work. A gravitational wave passing through a laser interferometer alternately changes the length of its two perpendicular arms, causing the interference pattern of the recombined beams to shift. The fractional change in arm length &delta;L/L = h/2 is the strain, and detecting strains of order 10<sup>&minus;21</sup> to 10<sup>&minus;23</sup> requires extraordinary experimental precision.
+      </p>
+      <p>
+        Unlike electromagnetic waves, which are spin-1 (vector) waves with two linear polarizations, gravitational waves are spin-2 (tensor) waves. This has the consequence that the leading order radiation mechanism is quadrupolar rather than dipolar. A system with time-varying mass dipole moment does not radiate gravitational waves (because the mass dipole moment's time derivative is the total momentum, which is conserved). A time-varying mass quadrupole is required, and the radiated power is given by the quadrupole formula. This means that gravitational waves are typically much weaker than electromagnetic radiation from comparable energy changes, but also that they couple so weakly to matter that they pass through nearly any amount of material essentially unimpeded.
+      </p>
+
+      <h2 id="quadrupole-formula">The Quadrupole Formula and Energy Radiation</h2>
+      <p>
+        The power radiated in gravitational waves by a slowly moving, weakly self-gravitating system is given by the quadrupole formula, first derived by Einstein in 1918. For a system with mass quadrupole moment tensor Q<sub>ij</sub> = &int; &rho;(x<sub>i</sub>x<sub>j</sub> &minus; (1/3)&delta;<sub>ij</sub>r<sup>2</sup>) d<sup>3</sup>x, the gravitational wave luminosity is:
+      </p>
+      <span class="equation">
+        P<sub>GW</sub> = G / (5c<sup>5</sup>) &langle; Q&#776;<sub>ij</sub> Q&#776;<sup>ij</sup> &rangle;
+      </span>
+      <p>
+        where Q&#776;<sub>ij</sub> denotes the third time derivative of the quadrupole tensor, and angle brackets denote a time average over several oscillation periods. The factor G/c<sup>5</sup> &asymp; 2.4 &times; 10<sup>&minus;53</sup> W<sup>&minus;1</sup> sets the natural scale for gravitational wave emission and explains why only astrophysical sources with extreme masses and velocities can produce detectable waves.
+      </p>
+      <p>
+        For a binary system of two masses m<sub>1</sub> and m<sub>2</sub> in a circular orbit with separation a and orbital angular frequency &Omega;, the quadrupole formula gives a gravitational wave luminosity of:
+      </p>
+      <span class="equation">
+        P<sub>GW</sub> = 32G<sup>4</sup> / (5c<sup>5</sup>) &times; (m<sub>1</sub>m<sub>2</sub>)<sup>2</sup>(m<sub>1</sub>+m<sub>2</sub>) / a<sup>5</sup>
+      </span>
+      <p>
+        This power comes at the expense of the orbital energy, causing the orbit to decay. For the Hulse-Taylor binary pulsar (PSR B1913+16), a system of two neutron stars discovered in 1974, the orbital period is decreasing at a rate in precise agreement with this energy loss via gravitational wave emission. This measurement, by Russell Hulse and Joseph Taylor, was the first indirect evidence for gravitational waves and was awarded the 1993 Nobel Prize in Physics. The agreement between the observed and predicted orbital decay rate is now better than 0.2%.
+      </p>
+      <p>
+        The characteristic dimensionless strain amplitude h produced by a binary system at luminosity distance D, with total mass M and reduced mass &mu;, is:
+      </p>
+      <span class="equation">
+        h &sim; 4G/c<sup>2</sup> &times; (M&mu;/D) &times; (v/c)<sup>2</sup>
+      </span>
+      <p>
+        where v is the relative orbital velocity. This shows that the strongest gravitational wave sources are massive, compact systems (high M, short periods implying high v/c) at relatively nearby distances. Binary black hole and neutron star mergers are the prime sources detectable by current interferometric detectors.
+      </p>
+
+      <h2 id="sources">Astrophysical Sources</h2>
+      <p>
+        Gravitational waves are produced whenever mass-energy undergoes accelerated motion with a time-varying quadrupole moment. Astrophysical sources are conventionally grouped by their character. Compact binary coalescences (CBCs) &mdash; merging pairs of black holes, neutron stars, or black hole-neutron star pairs &mdash; are the strongest sources detected by LIGO and Virgo. These produce a characteristic chirp signal: a sinusoidal wave whose frequency and amplitude both increase as the orbit tightens, reaching a peak at merger.
+      </p>
+      <p>
+        Continuous gravitational wave sources are spinning neutron stars (pulsars) with non-axisymmetric mass distributions. If a pulsar has a small equatorial ellipticity &epsilon; (a "mountain" on its surface), it emits gravitational waves at twice the spin frequency. The expected strains are small (h &sim; 10<sup>&minus;26</sup> to 10<sup>&minus;28</sup>), requiring months to years of coherent integration to detect. No continuous sources have been confirmed as of 2025, placing upper limits on neutron star ellipticities of order 10<sup>&minus;8</sup> or less.
+      </p>
+      <p>
+        Burst sources are short-duration, poorly-modeled transients associated with stellar core collapse supernovae, pulsar glitches, or other energetic events. Core-collapse supernovae in the Milky Way or nearby galaxies would produce gravitational wave bursts potentially detectable by current instruments, but the wave morphology is complex and depends sensitively on the explosion dynamics. The detection of gravitational waves from a Galactic supernova, possibly coincident with a neutrino burst, would yield extraordinary information about stellar collapse physics.
+      </p>
+      <p>
+        Extreme mass ratio inspirals (EMRIs) occur when a stellar-mass compact object (a black hole or neutron star) spirals into a massive black hole at a galactic center. These systems radiate gravitational waves for many years before the final plunge and are prime sources for the space-based LISA detector. Because the smaller body can complete hundreds of thousands of orbits while detectable, EMRIs allow extraordinarily precise mapping of the spacetime geometry around massive black holes, testing general relativity in the strong-field regime.
+      </p>
+
+      <h2 id="binary-mergers">Binary Mergers: Inspiral, Merger, and Ringdown</h2>
+      <p>
+        The gravitational wave signal from a compact binary merger has three distinct phases: inspiral, merger, and ringdown. During the inspiral phase, the two bodies orbit each other with gradually decreasing separation as orbital energy is radiated away in gravitational waves. The gravitational wave frequency is twice the orbital frequency, and the system sweeps upward from very low frequencies (millihertz for supermassive black holes, tens of hertz for stellar-mass systems entering the LIGO band) to the merger frequency determined by the total mass: f<sub>merger</sub> &sim; c<sup>3</sup>/(G M).
+      </p>
+      <p>
+        For stellar-mass binary black holes with total mass M &sim; 30 M<sub>sun</sub>, the merger frequency is around 150 Hz, squarely in the LIGO sensitivity band. For the neutron star binary GW170817 with total mass &sim;2.7 M<sub>sun</sub>, the signal was audible in the LIGO band for about 100 seconds before merger. The inspiral waveform is well-described by post-Newtonian approximations (expansions in powers of v/c) at early times and by numerical relativity simulations near merger.
+      </p>
+      <p>
+        During the inspiral, the gravitational wave signal encodes the masses and spins of the compact objects through characteristic phase evolution. The leading effect is controlled by the chirp mass:
+      </p>
+      <span class="equation">
+        M<sub>chirp</sub> = (m<sub>1</sub>m<sub>2</sub>)<sup>3/5</sup> / (m<sub>1</sub>+m<sub>2</sub>)<sup>1/5</sup>
+      </span>
+      <p>
+        which determines the rate of frequency increase. Higher-order corrections depend on the mass ratio and the spin angular momenta of the objects. By matching the observed waveform to a bank of theoretical templates, parameter estimation algorithms can determine the masses and spins to remarkable precision.
+      </p>
+      <p>
+        The merger phase occurs when the two bodies are separated by only a few Schwarzschild radii and moving at a significant fraction of the speed of light. This highly nonlinear phase can only be described by numerical relativity &mdash; direct numerical solution of the full Einstein equations on a computer. Numerical relativity simulations of binary black hole mergers, which had been a major unsolved problem for decades, were achieved in breakthrough papers by Pretorius (2005) and independently by Campanelli et al. and Baker et al. (2006). These simulations allow accurate prediction of the merger waveform and are essential for matched-filter searches.
+      </p>
+      <p>
+        The ringdown phase follows the merger. The merged object (a black hole in the case of binary black hole mergers) is highly distorted and radiates gravitational waves as it settles to its final Kerr black hole state. The ringdown is characterized by damped sinusoidal oscillations called quasinormal modes (QNMs), with complex frequencies determined solely by the mass and spin of the final black hole through theorems of general relativity. Detecting multiple QNMs would constitute a spectroscopic test of the no-hair theorem.
+      </p>
+
+      <h2 id="ligo-virgo">LIGO, Virgo, and Detection Technology</h2>
+      <p>
+        The Laser Interferometer Gravitational-Wave Observatory (LIGO) consists of two detectors located at Hanford, Washington, and Livingston, Louisiana, separated by 3,000 km. Each detector is a Michelson laser interferometer with 4-km-long arm cavities. Light from a highly stabilized Nd:YAG laser (wavelength 1064 nm, power ~100 W) is split at a beam splitter, sent down the two arms, reflected by end mirrors, and recombined. A gravitational wave changes the relative length of the two arms, causing a phase shift proportional to the strain h.
+      </p>
+      <p>
+        Achieving sensitivity to strains of 10<sup>&minus;21</sup> to 10<sup>&minus;23</sup> requires overcoming an extraordinary range of noise sources. Seismic noise (ground vibrations) dominates at low frequencies and is mitigated by multi-stage pendulum suspension systems that isolate the mirrors from the ground. Thermal noise from Brownian motion of the mirror surfaces and suspensions limits sensitivity at intermediate frequencies and is reduced by using fused silica suspensions and high-quality mirror coatings cooled to minimize thermal fluctuations. At high frequencies, shot noise from the discrete nature of photons is the fundamental limit, and is reduced by using high laser power and optical techniques such as power recycling and signal recycling cavities.
+      </p>
+      <p>
+        Advanced LIGO, which began operation in 2015, uses 40-kg fused silica mirrors, Fabry-Perot arm cavities that store light for the equivalent of ~280 round trips (enhancing the effective arm length to ~1120 km), power recycling to boost the effective laser power to ~800 kW in the arm cavities, and sophisticated active seismic isolation systems. The strain sensitivity achieved is approximately 10<sup>&minus;23</sup> Hz<sup>&minus;1/2</sup> near 100 Hz.
+      </p>
+      <p>
+        The Virgo detector, located near Pisa, Italy, is a 3-km Michelson interferometer operated by the EGO consortium. Despite shorter arms, Advanced Virgo achieves sensitivity comparable to LIGO through similar power recycling and suspension techniques. The addition of Virgo to the network in 2017 was crucial: with three geographically separated detectors, the sky localization of gravitational wave sources improved dramatically (from hundreds of square degrees to tens), enabling electromagnetic follow-up observations. The KAGRA detector in Japan joined the network in 2020, further improving localization and providing unique capabilities through its cryogenic mirror cooling.
+      </p>
+
+      <h2 id="observations">Key Observations and Discoveries</h2>
+      <p>
+        GW150914 was the first direct detection of gravitational waves, observed on September 14, 2015, by both LIGO detectors with a time delay of 6.9 milliseconds. The signal was consistent with the merger of two black holes with masses approximately 36 M<sub>sun</sub> and 29 M<sub>sun</sub> at a distance of about 1.3 billion light-years, producing a final black hole of approximately 62 M<sub>sun</sub>. The "missing" 3 M<sub>sun</sub> was radiated as gravitational waves, with a peak luminosity of approximately 3.6 &times; 10<sup>49</sup> W &mdash; briefly outshining the entire observable universe in gravitational radiation.
+      </p>
+      <p>
+        GW170817, detected on August 17, 2017, was the first gravitational wave detection from a binary neutron star merger. This event was revolutionary in multiple ways: it was simultaneously observed by electromagnetic telescopes across the full spectrum, from gamma rays to radio waves, making it the first multi-messenger gravitational wave source. The coincident short gamma-ray burst (GRB 170817A), observed by the Fermi and INTEGRAL satellites 1.74 seconds after the gravitational wave merger, confirmed that neutron star mergers are progenitors of at least some short gamma-ray bursts &mdash; a longstanding astrophysical question.
+      </p>
+      <p>
+        The electromagnetic counterpart of GW170817, named AT2017gfo, was observed by dozens of telescopes as a kilonova: a transient powered by the radioactive decay of heavy r-process elements synthesized in the neutron star merger. The characteristic spectral signatures revealed the production of gold, platinum, and other heavy elements, confirming that neutron star mergers are primary sites of r-process nucleosynthesis and thus major contributors to cosmic chemical enrichment. GW170817 also allowed an independent measurement of the Hubble constant H<sub>0</sub> = 70<sup>+12</sup><sub>&minus;8</sub> km/s/Mpc, combining the gravitational wave distance with the redshift of the host galaxy.
+      </p>
+      <p>
+        By the end of LIGO-Virgo's third observing run (O3) in 2020, the GWTC (Gravitational Wave Transient Catalog) contained 90 gravitational wave events, predominantly binary black hole mergers spanning total masses from about 10 to over 100 solar masses. Notable events include GW190521, a merger of two black holes each more massive than 85 M<sub>sun</sub> &mdash; in the pair-instability mass gap where ordinary stellar evolution does not produce black holes &mdash; forming a remnant of approximately 150 M<sub>sun</sub>, the first confirmed intermediate-mass black hole. The fourth observing run (O4), which began in 2023, continues to accumulate detections at a rate of roughly one per week.
+      </p>
+
+      <h2 id="stochastic-background">Stochastic Gravitational Wave Background</h2>
+      <p>
+        A stochastic gravitational wave background (SGWB) is an isotropic, unpolarized, statistically stationary random signal formed by the superposition of many unresolved sources. Analogous to the <a href="cosmic-microwave-background.html">cosmic microwave background</a> in electromagnetism, different components of the SGWB encode different epochs of cosmic history. Searches for a SGWB require cross-correlating the outputs of two or more detectors separated in space, since an isotropic stochastic signal will be correlated between nearby detectors but uncorrelated with independent noise.
+      </p>
+      <p>
+        The astrophysical SGWB is formed by the superposition of all unresolved compact binary coalescences throughout the universe. The binary black hole merger rate measured from resolved detections implies a SGWB at the level of &Omega;<sub>GW</sub> &sim; 10<sup>&minus;9</sup> near 25 Hz (where &Omega;<sub>GW</sub> is the gravitational wave energy density per logarithmic frequency bin as a fraction of the critical closure density). This signal is expected to be detected by advanced detectors in the coming years.
+      </p>
+      <p>
+        A cosmological SGWB could arise from processes in the very early universe. First-order phase transitions in the electroweak or QCD epochs could produce gravitational waves through bubble collisions, sound waves, and magnetohydrodynamic turbulence. Cosmic string networks, if they exist, would produce a characteristic SGWB with a power-law spectrum. Amplification of quantum vacuum fluctuations during inflation could produce primordial gravitational waves imprinted on the CMB as B-mode polarization at angular scales corresponding to the horizon at inflation.
+      </p>
+
+      <h2 id="pulsar-timing">Pulsar Timing Arrays</h2>
+      <p>
+        Pulsar timing arrays (PTAs) use millisecond pulsars as galactic-scale gravitational wave detectors. Millisecond pulsars are extremely stable rotators, with rotational periods of 1-10 ms and timing stabilities rivaling atomic clocks. A gravitational wave passing between Earth and a pulsar causes a characteristic modulation of the observed pulse arrival times. By monitoring many pulsars simultaneously, one can search for correlated signals in their timing residuals.
+      </p>
+      <p>
+        PTAs are sensitive to gravitational waves in the nanohertz frequency band, corresponding to periods of years to decades. The primary expected source in this band is a background from supermassive black hole binaries (SMBHBs) with masses 10<sup>8</sup> to 10<sup>10</sup> M<sub>sun</sub>, formed after galaxy mergers. In June 2023, four major PTAs (NANOGrav, EPTA, PPTA, and InPTA) simultaneously announced strong evidence for a gravitational wave background consistent with SMBHB inspirals, marking the first detection of gravitational waves in the nanohertz band.
+      </p>
+      <p>
+        The key signature of a gravitational wave background in PTA data is the Hellings-Downs correlation: a specific angular dependence of the correlated timing residuals between pairs of pulsars that depends only on the angular separation between the pulsars. This quadrupolar angular pattern is the unique fingerprint of a tensor gravitational wave background and is what distinguishes it from common noise sources. The 2023 PTA announcements reported evidence for this Hellings-Downs correlation, providing confidence that a genuine gravitational wave background has been detected.
+      </p>
+
+      <h2 id="multi-messenger">Multi-Messenger Astronomy</h2>
+      <p>
+        The detection of GW170817 and its electromagnetic counterparts inaugurated the era of multi-messenger astronomy, in which gravitational waves are combined with observations across the electromagnetic spectrum, as well as neutrinos and cosmic rays, to study astrophysical events with maximum completeness. Each messenger carries complementary information: gravitational waves probe the bulk dynamics and masses of compact objects; electromagnetic observations probe the ejected matter, nucleosynthesis, and plasma physics; neutrinos probe the innermost layers of a neutron star or supernova core.
+      </p>
+      <p>
+        The combined gravitational wave and electromagnetic observations of GW170817/AT2017gfo yielded an extraordinary scientific harvest. They constrained the neutron star equation of state by measuring tidal deformabilities from the gravitational wave signal; they confirmed the neutron star merger origin of short GRBs; they demonstrated heavy element nucleosynthesis in the kilonova; they tested general relativity by verifying that gravitational and electromagnetic waves travel at the same speed; and they provided an independent Hubble constant measurement. No single type of observation could have yielded all of these results.
+      </p>
+      <p>
+        Future multi-messenger observations will benefit from improved gravitational wave detector sensitivity (detecting binary neutron star mergers to distances of hundreds of Mpc with next-generation detectors), improved sky localization from larger detector networks, and coordinated electromagnetic follow-up by wide-field survey telescopes such as the Rubin Observatory. The Cherenkov Telescope Array (CTA) and next-generation neutrino detectors like IceCube-Gen2 will extend multi-messenger coverage to gamma rays and neutrinos. The synergistic analysis of multiple messengers promises to revolutionize our understanding of the most energetic phenomena in the cosmos.
+      </p>
+
+      <h2 id="future-detectors">Future Detectors</h2>
+      <p>
+        The next generation of ground-based gravitational wave detectors will extend sensitivity to lower frequencies and greater distances. The Einstein Telescope (ET), a proposed European cryogenic underground detector with triangular geometry and 10-km arms, aims for a factor of ~10 improvement in strain sensitivity over Advanced LIGO, enabling detection of binary mergers to cosmological distances (z &sim; 2 for binary neutron stars). The Cosmic Explorer (CE), a proposed US next-generation detector with 20-40 km arms, would achieve even greater sensitivity and enable a complete census of binary black hole and neutron star mergers throughout the observable universe.
+      </p>
+      <p>
+        The Laser Interferometer Space Antenna (LISA), a space-based detector proposed by ESA and NASA, will consist of three spacecraft in a triangular formation, 2.5 million km apart, in a heliocentric orbit. LISA is sensitive to gravitational waves in the millihertz band (10<sup>&minus;4</sup> to 10<sup>&minus;1</sup> Hz) and will detect thousands of sources including massive black hole binary mergers at cosmological distances, thousands of Galactic compact binary systems (the "foreground"), EMRIs around massive black holes, and potentially cosmological phase transition backgrounds. LISA was officially adopted by ESA in 2024, with launch planned for the mid-2030s.
+      </p>
+      <p>
+        DECIGO (DECihertz Interferometer Gravitational-wave Observatory), a proposed Japanese space mission, would operate in the decihertz band (0.1-10 Hz) between the ground-based and space-based bands. This band contains the early inspiral of neutron star binaries before they enter the ground-based band, allowing years of advance warning for multi-messenger observations. The decihertz band is also particularly sensitive to primordial gravitational wave backgrounds from inflation and first-order phase transitions.
+      </p>
+
+      <h2 id="see-also">See Also</h2>
+      <ul class="see-also-list">
+        <li><a href="general-relativity.html">General Relativity</a></li>
+        <li><a href="black-holes.html">Black Holes</a></li>
+        <li><a href="neutron-stars.html">Neutron Stars</a></li>
+        <li><a href="spacetime.html">Spacetime</a></li>
+        <li><a href="cosmology.html">Cosmology</a></li>
+        <li><a href="cosmic-microwave-background.html">Cosmic Microwave Background</a></li>
+        <li><a href="hawking-radiation.html">Hawking Radiation</a></li>
+        <li><a href="special-relativity.html">Special Relativity</a></li>
+      </ul>
+
+      <h2 id="references">References</h2>
+      <div class="references">
+        <p>Abbott, B.P. et al. (LIGO Scientific Collaboration and Virgo Collaboration) (2016). "Observation of Gravitational Waves from a Binary Black Hole Merger." <em>Physical Review Letters</em> 116: 061102.</p>
+        <p>Abbott, B.P. et al. (2017). "GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral." <em>Physical Review Letters</em> 119: 161101.</p>
+        <p>Einstein, A. (1916). "&Uuml;ber Gravitationswellen." <em>Sitzungsberichte der K&ouml;niglich Preu&szlig;ischen Akademie der Wissenschaften</em>: 154&ndash;167.</p>
+        <p>Hulse, R.A. &amp; Taylor, J.H. (1975). "Discovery of a pulsar in a binary system." <em>Astrophysical Journal Letters</em> 195: L51&ndash;L53.</p>
+        <p>Maggiore, M. (2007). <em>Gravitational Waves: Theory and Experiments</em>. Oxford University Press.</p>
+        <p>Schutz, B.F. (1986). "Determining the Hubble constant from gravitational wave observations." <em>Nature</em> 323: 310&ndash;311.</p>
+        <p>Pretorius, F. (2005). "Evolution of Binary Black-Hole Spacetimes." <em>Physical Review Letters</em> 95: 121101.</p>
+        <p>NANOGrav Collaboration (2023). "The NANOGrav 15-Year Data Set: Evidence for a Gravitational-Wave Background." <em>Astrophysical Journal Letters</em> 951: L8.</p>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Physics Wiki &mdash; A static educational resource. Content is for informational purposes only.
+  </footer>
+
+</body>
+</html>

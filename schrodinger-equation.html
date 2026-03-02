@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schrödinger Equation - Physics Wiki</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-banner">
+    <div>
+      <a href="index.html" class="site-banner__logo">&#9883; Physics Wiki</a>
+      <span class="site-banner__tagline">The open encyclopedia of physics</span>
+    </div>
+    <nav class="site-banner__nav">
+      <a href="black-holes.html">Black Holes</a>
+      <a href="quantum-mechanics.html">Quantum Mechanics</a>
+      <a href="gravity.html">Gravity</a>
+    </nav>
+  </header>
+
+  <div class="page-wrapper">
+    <aside class="sidebar">
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Cosmology &amp; Astrophysics</div>
+        <ul class="sidebar__list">
+          <li><a href="black-holes.html">Black Holes</a></li>
+          <li><a href="neutron-stars.html">Neutron Stars</a></li>
+          <li><a href="hawking-radiation.html">Hawking Radiation</a></li>
+          <li><a href="black-hole-thermodynamics.html">Black Hole Thermodynamics</a></li>
+          <li><a href="wormholes.html">Wormholes</a></li>
+          <li><a href="big-bang.html">The Big Bang</a></li>
+          <li><a href="cosmology.html">Cosmology</a></li>
+          <li><a href="cosmic-microwave-background.html">Cosmic Microwave Background</a></li>
+          <li><a href="dark-matter.html">Dark Matter</a></li>
+          <li><a href="dark-energy.html">Dark Energy</a></li>
+        </ul>
+      </div>
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Quantum Physics</div>
+        <ul class="sidebar__list">
+          <li><a href="quantum-mechanics.html">Quantum Mechanics</a></li>
+          <li><a href="quantum-entanglement.html">Quantum Entanglement</a></li>
+          <li><a href="quantum-tunneling.html">Quantum Tunneling</a></li>
+          <li><a href="wave-particle-duality.html">Wave-Particle Duality</a></li>
+          <li><a href="uncertainty-principle.html">Uncertainty Principle</a></li>
+          <li><a href="schrodinger-equation.html" class="active">Schr&ouml;dinger Equation</a></li>
+          <li><a href="quantum-field-theory.html">Quantum Field Theory</a></li>
+          <li><a href="quantum-chromodynamics.html">Quantum Chromodynamics</a></li>
+          <li><a href="quantum-computing.html">Quantum Computing</a></li>
+        </ul>
+      </div>
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Gravity &amp; Relativity</div>
+        <ul class="sidebar__list">
+          <li><a href="gravity.html">Gravity</a></li>
+          <li><a href="general-relativity.html">General Relativity</a></li>
+          <li><a href="special-relativity.html">Special Relativity</a></li>
+          <li><a href="spacetime.html">Spacetime</a></li>
+          <li><a href="time-dilation.html">Time Dilation</a></li>
+          <li><a href="gravitational-waves.html">Gravitational Waves</a></li>
+        </ul>
+      </div>
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Particles &amp; Forces</div>
+        <ul class="sidebar__list">
+          <li><a href="standard-model.html">The Standard Model</a></li>
+          <li><a href="particle-physics.html">Particle Physics</a></li>
+          <li><a href="nuclear-physics.html">Nuclear Physics</a></li>
+          <li><a href="electromagnetism.html">Electromagnetism</a></li>
+          <li><a href="string-theory.html">String Theory</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="content">
+      <h1 class="article-title">Schr&ouml;dinger Equation</h1>
+
+      <div class="infobox">
+        <div class="infobox__title">Schr&ouml;dinger Equation</div>
+        <table>
+          <tr><th>Formulated by</th><td>Erwin Schr&ouml;dinger, 1926</td></tr>
+          <tr><th>Branch</th><td>Quantum Mechanics</td></tr>
+          <tr><th>Type</th><td>Linear partial differential equation</td></tr>
+          <tr><th>Nobel Prize</th><td>Schr&ouml;dinger &amp; Dirac, 1933</td></tr>
+          <tr><th>Key quantity</th><td>Wave function &psi;(<b>r</b>, t)</td></tr>
+          <tr><th>Probability rule</th><td>|&psi;|<sup>2</sup> (Born rule)</td></tr>
+          <tr><th>Domain</th><td>Non-relativistic quantum mechanics</td></tr>
+          <tr><th>Relativistic generalization</th><td>Dirac equation, Klein-Gordon equation</td></tr>
+        </table>
+      </div>
+
+      <p>
+        The <strong>Schr&ouml;dinger equation</strong> is the fundamental dynamical equation of non-relativistic <a href="quantum-mechanics.html">quantum mechanics</a>. Formulated by the Austrian physicist Erwin Schr&ouml;dinger in 1926, it describes how the quantum state of a physical system evolves in time. The equation occupies the same foundational role in quantum mechanics that Newton's laws occupy in classical mechanics: it determines, given the initial quantum state of a system and the forces acting on it, how that state changes with time.
+      </p>
+      <p>
+        At the heart of the Schr&ouml;dinger equation is the wave function &psi;(<b>r</b>, t), a complex-valued function of position and time. The physical content of the wave function is given by the Born rule: the probability of finding the particle in a small volume d<sup>3</sup>r around position <b>r</b> at time t is |&psi;(<b>r</b>, t)|<sup>2</sup> d<sup>3</sup>r. This probabilistic interpretation was one of the most revolutionary aspects of quantum mechanics, representing a fundamental departure from the deterministic worldview of classical physics.
+      </p>
+
+      <div class="toc">
+        <div class="toc__title">Contents</div>
+        <ol class="toc__list">
+          <li><a href="#historical-development">Historical Development</a></li>
+          <li><a href="#time-dependent">The Time-Dependent Schr&ouml;dinger Equation</a></li>
+          <li><a href="#time-independent">The Time-Independent Schr&ouml;dinger Equation</a></li>
+          <li><a href="#probability-interpretation">Probability Interpretation and the Born Rule</a></li>
+          <li><a href="#particle-in-a-box">Particle in a Box</a></li>
+          <li><a href="#harmonic-oscillator">Quantum Harmonic Oscillator</a></li>
+          <li><a href="#hydrogen-atom">Hydrogen Atom</a></li>
+          <li><a href="#tunneling">Quantum Tunneling</a></li>
+          <li><a href="#many-body">Many-Body Schr&ouml;dinger Equation</a></li>
+          <li><a href="#interpretations">Interpretations and Measurement</a></li>
+          <li><a href="#see-also">See Also</a></li>
+          <li><a href="#references">References</a></li>
+        </ol>
+      </div>
+
+      <h2 id="historical-development">Historical Development</h2>
+      <p>
+        The development of the Schr&ouml;dinger equation was motivated by a confluence of ideas from the old quantum theory and de Broglie's hypothesis. By 1925, quantum theory had achieved remarkable successes in explaining atomic spectra and blackbody radiation, but it rested on ad hoc rules (Bohr's quantization conditions) without a coherent dynamical framework. The situation was unsatisfying: why were only certain orbits allowed, and what happened during transitions between them?
+      </p>
+      <p>
+        In 1924, Louis de Broglie proposed, in his doctoral thesis, that matter has a wave nature just as light was found to have a particle nature. He postulated that a particle of momentum p has an associated wavelength &lambda; = h/p, where h is Planck's constant. This de Broglie hypothesis was bold and initially had little direct experimental support, but it provided the conceptual bridge that Schr&ouml;dinger used to construct his wave equation.
+      </p>
+      <p>
+        Erwin Schr&ouml;dinger, inspired by a remark by Peter Debye that if particles have wave properties, there should be a wave equation describing them, developed his equation over a remarkable period of creative work in late 1925 and early 1926 at the Swiss Federal Institute of Technology in Zurich, reportedly while on holiday in Arosa. He published four seminal papers on "Quantisierung als Eigenwertproblem" (Quantization as an Eigenvalue Problem) in early 1926, establishing wave mechanics. He showed that his equation correctly reproduced the energy levels of the hydrogen atom, the harmonic oscillator, and the rigid rotor without any ad hoc assumptions.
+      </p>
+      <p>
+        Almost simultaneously, Werner Heisenberg, Max Born, and Pascual Jordan had developed an alternative formulation called matrix mechanics (1925), which expressed quantum mechanics entirely in terms of matrices and algebraic relations. The two formulations appeared very different but gave identical results. Schr&ouml;dinger proved their mathematical equivalence in 1926, and Paul Dirac later provided a unified abstract framework (the transformation theory) in which both matrix mechanics and wave mechanics are special representations of a more general quantum theory.
+      </p>
+      <p>
+        The physical interpretation of the wave function was not immediately clear. Schr&ouml;dinger himself initially thought of |&psi;|<sup>2</sup> as a charge density distribution. Max Born proposed the correct probabilistic interpretation in 1926: |&psi;|<sup>2</sup> gives the probability density for finding the particle at a given position. This Born rule, though deeply counterintuitive, was confirmed by experiment and is now a foundational postulate of quantum mechanics. Born received the Nobel Prize in Physics in 1954 partly for this interpretation.
+      </p>
+
+      <h2 id="time-dependent">The Time-Dependent Schr&ouml;dinger Equation</h2>
+      <p>
+        The time-dependent Schr&ouml;dinger equation (TDSE) governs the evolution of the wave function with time for a quantum system. For a single non-relativistic particle of mass m moving in a potential V(<b>r</b>, t), it reads:
+      </p>
+      <span class="equation">
+        i&hbar; &part;&psi;(<b>r</b>, t)/&part;t = [&minus;&hbar;<sup>2</sup>/(2m) &nabla;<sup>2</sup> + V(<b>r</b>, t)] &psi;(<b>r</b>, t)
+      </span>
+      <p>
+        Here &hbar; = h/(2&pi;) is the reduced Planck constant, &nabla;<sup>2</sup> = &part;<sup>2</sup>/&part;x<sup>2</sup> + &part;<sup>2</sup>/&part;y<sup>2</sup> + &part;<sup>2</sup>/&part;z<sup>2</sup> is the Laplacian operator, and the expression in brackets is the Hamiltonian operator H = T + V (kinetic plus potential energy). The equation can be written compactly as:
+      </p>
+      <span class="equation">
+        i&hbar; &part;&psi;/&part;t = H&psi;
+      </span>
+      <p>
+        This is a first-order partial differential equation in time, meaning that specifying the wave function at an initial time t<sub>0</sub> completely determines its future evolution &mdash; the equation is deterministic in this sense. The quantum indeterminacy enters only when a measurement is performed, at which point the wave function collapses to an eigenstate of the measured observable. This distinction between the deterministic evolution of the wave function and the indeterminate outcomes of measurements is one of the deepest and most debated features of quantum mechanics.
+      </p>
+      <p>
+        The Schr&ouml;dinger equation is linear: if &psi;<sub>1</sub> and &psi;<sub>2</sub> are both solutions, so is any linear combination c<sub>1</sub>&psi;<sub>1</sub> + c<sub>2</sub>&psi;<sub>2</sub>. This superposition principle is fundamental to quantum mechanics and has no classical analog. It underlies phenomena such as the double-slit experiment (where a single particle produces an interference pattern by passing through both slits simultaneously), <a href="quantum-entanglement.html">quantum entanglement</a>, and the operation of <a href="quantum-computing.html">quantum computers</a>.
+      </p>
+      <p>
+        The equation also implies conservation of probability: if the wave function is normalized at one time (&int;|&psi;|<sup>2</sup> d<sup>3</sup>r = 1), it remains normalized at all later times (assuming Hermitian H). This follows from the continuity equation for the probability density &rho; = |&psi;|<sup>2</sup>:
+      </p>
+      <span class="equation">
+        &part;&rho;/&part;t + &nabla; &middot; <b>j</b> = 0
+      </span>
+      <p>
+        where <b>j</b> = (&hbar;/2mi)[&psi;<sup>*</sup>&nabla;&psi; &minus; &psi;&nabla;&psi;<sup>*</sup>] is the probability current density. This is the quantum mechanical analog of the classical continuity equation for a conserved fluid.
+      </p>
+
+      <h2 id="time-independent">The Time-Independent Schr&ouml;dinger Equation</h2>
+      <p>
+        When the Hamiltonian does not depend explicitly on time (H = H(<b>r</b>), V = V(<b>r</b>)), one can seek separable solutions of the form &psi;(<b>r</b>, t) = &phi;(<b>r</b>)e<sup>&minus;iEt/&hbar;</sup>. Substituting into the time-dependent equation yields the time-independent Schr&ouml;dinger equation (TISE):
+      </p>
+      <span class="equation">
+        H&phi;(<b>r</b>) = [&minus;&hbar;<sup>2</sup>/(2m) &nabla;<sup>2</sup> + V(<b>r</b>)] &phi;(<b>r</b>) = E&phi;(<b>r</b>)
+      </span>
+      <p>
+        This is an eigenvalue equation: &phi;(<b>r</b>) are the eigenfunctions of the Hamiltonian operator H, and E are the corresponding eigenvalues (allowed energies). The condition that the eigenfunctions be physically acceptable (normalizable and satisfying appropriate boundary conditions) restricts the allowed energies to a discrete set or a continuum, depending on the potential.
+      </p>
+      <p>
+        The eigenfunctions &phi;<sub>n</sub>(<b>r</b>) with energies E<sub>n</sub> are called stationary states because the probability density |&phi;<sub>n</sub>(<b>r</b>)|<sup>2</sup> is time-independent for these states. A general solution of the time-dependent equation is a superposition of stationary states:
+      </p>
+      <span class="equation">
+        &psi;(<b>r</b>, t) = &sum;<sub>n</sub> c<sub>n</sub> &phi;<sub>n</sub>(<b>r</b>) e<sup>&minus;iE<sub>n</sub>t/&hbar;</sup>
+      </span>
+      <p>
+        where the coefficients c<sub>n</sub> are determined by the initial condition &psi;(<b>r</b>, 0), via c<sub>n</sub> = &int; &phi;<sub>n</sub><sup>*</sup>(<b>r</b>) &psi;(<b>r</b>, 0) d<sup>3</sup>r. The probability of measuring energy E<sub>n</sub> in state &psi; is |c<sub>n</sub>|<sup>2</sup>. This expansion in stationary states is the quantum mechanical analog of a Fourier series, exploiting the fact that the eigenfunctions of H form a complete orthonormal basis for the space of physically admissible wave functions.
+      </p>
+      <p>
+        The time-independent Schr&ouml;dinger equation is the workhorse of quantum chemistry and atomic physics. Solving it for the potential energy function corresponding to the electron-nucleus interaction gives the allowed energy levels and wave functions of atoms. For multi-electron atoms and molecules, the equation is too complex to solve exactly, and sophisticated approximate methods (perturbation theory, variational methods, density functional theory) are used. These methods underpin computational chemistry and materials science.
+      </p>
+
+      <h2 id="probability-interpretation">Probability Interpretation and the Born Rule</h2>
+      <p>
+        The wave function &psi;(<b>r</b>, t) is a complex-valued function. By itself, it has no direct physical meaning. The Born rule provides the connection between the wave function and physical observations: the probability of finding a particle in the infinitesimal volume element d<sup>3</sup>r around position <b>r</b> at time t is:
+      </p>
+      <span class="equation">
+        dP = |&psi;(<b>r</b>, t)|<sup>2</sup> d<sup>3</sup>r
+      </span>
+      <p>
+        For a wave function to be physically acceptable (representing a particle that can be found somewhere), it must be normalizable: &int; |&psi;(<b>r</b>, t)|<sup>2</sup> d<sup>3</sup>r = 1. This normalization condition is preserved by the Schr&ouml;dinger equation for a Hermitian Hamiltonian, ensuring probabilistic consistency over time.
+      </p>
+      <p>
+        More generally, the Born rule applies to any observable A with eigenfunctions &phi;<sub>n</sub> and eigenvalues a<sub>n</sub>: expanding the state in the eigenbasis, &psi; = &sum;<sub>n</sub> c<sub>n</sub>&phi;<sub>n</sub>, the probability of obtaining eigenvalue a<sub>n</sub> in a measurement of A is |c<sub>n</sub>|<sup>2</sup>. The expectation value (average outcome of many measurements) is:
+      </p>
+      <span class="equation">
+        &langle;A&rangle; = &int; &psi;<sup>*</sup>(<b>r</b>, t) A &psi;(<b>r</b>, t) d<sup>3</sup>r = &sum;<sub>n</sub> a<sub>n</sub> |c<sub>n</sub>|<sup>2</sup>
+      </span>
+      <p>
+        The spread of measurement outcomes around the expectation value is characterized by the standard deviation &Delta;A = (&langle;A<sup>2</sup>&rangle; &minus; &langle;A&rangle;<sup>2</sup>)<sup>1/2</sup>. The <a href="uncertainty-principle.html">Heisenberg uncertainty principle</a> follows from the non-commutativity of position and momentum operators: &Delta;x &middot; &Delta;p<sub>x</sub> &ge; &hbar;/2 for any quantum state. This is not a limitation of measurement precision but a fundamental feature of the quantum state itself.
+      </p>
+      <p>
+        The probabilistic nature of quantum measurement was deeply troubling to many physicists, including Einstein, who believed that quantum mechanics was incomplete and that a deeper, deterministic theory would eventually be found. This debate culminated in the EPR paradox (1935) and was definitively resolved in favor of irreducible quantum indeterminacy by Bell's theorem (1964) and subsequent experiments by Aspect et al. (1982) and many others, which ruled out local hidden variable theories as completions of quantum mechanics.
+      </p>
+
+      <h2 id="particle-in-a-box">Particle in a Box</h2>
+      <p>
+        The particle in a box (infinite square well) is the simplest quantum system that exhibits energy quantization. A particle of mass m is confined to a one-dimensional region 0 &le; x &le; L, with infinite potential walls (V = 0 inside, V = &infin; outside). The boundary conditions require &phi;(0) = &phi;(L) = 0. The solutions to the TISE inside the box are standing waves:
+      </p>
+      <span class="equation">
+        &phi;<sub>n</sub>(x) = (2/L)<sup>1/2</sup> sin(n&pi;x/L), &nbsp; n = 1, 2, 3, ...
+      </span>
+      <p>
+        with energy eigenvalues:
+      </p>
+      <span class="equation">
+        E<sub>n</sub> = n<sup>2</sup>&pi;<sup>2</sup>&hbar;<sup>2</sup> / (2mL<sup>2</sup>) = n<sup>2</sup> E<sub>1</sub>
+      </span>
+      <p>
+        where E<sub>1</sub> = &pi;<sup>2</sup>&hbar;<sup>2</sup>/(2mL<sup>2</sup>) is the ground state energy. Several profound features are immediately apparent. First, the energy is quantized: only discrete values E<sub>n</sub> are allowed, and the quantum number n = 1, 2, 3, ... cannot be zero. Second, the ground state energy E<sub>1</sub> is nonzero &mdash; this is the zero-point energy, a consequence of the <a href="uncertainty-principle.html">uncertainty principle</a>. Confining the particle to a box of length L requires &Delta;x &sim; L, which implies &Delta;p &sim; &hbar;/L by the uncertainty relation, and kinetic energy &sim; &Delta;p<sup>2</sup>/2m &sim; &hbar;<sup>2</sup>/(2mL<sup>2</sup>) &sim; E<sub>1</sub>.
+      </p>
+      <p>
+        Third, the energy levels scale as n<sup>2</sup> and as 1/L<sup>2</sup> &mdash; smaller boxes have larger energy spacings. This has direct physical relevance: quantum dots (semiconductor nanocrystals of varying size) exhibit tunable optical absorption and emission spectra because the confinement energy E<sub>1</sub> depends on the dot size L. Larger dots emit redder light; smaller dots emit bluer light. This simple model, extended to three dimensions and to finite potential wells, underlies much of semiconductor physics and nanotechnology.
+      </p>
+      <p>
+        The three-dimensional particle in a cubic box of side L has wave functions &phi;<sub>n1,n2,n3</sub> = (2/L)<sup>3/2</sup> sin(n<sub>1</sub>&pi;x/L) sin(n<sub>2</sub>&pi;y/L) sin(n<sub>3</sub>&pi;z/L) and energy eigenvalues E<sub>n1,n2,n3</sub> = (n<sub>1</sub><sup>2</sup> + n<sub>2</sub><sup>2</sup> + n<sub>3</sub><sup>2</sup>)E<sub>1</sub>. Multiple combinations of (n<sub>1</sub>, n<sub>2</sub>, n<sub>3</sub>) can give the same total energy, a phenomenon called degeneracy. The density of states at high energies, obtained by counting quantum states in a shell of energy space, is g(E) &propto; E<sup>1/2</sup>, which underlies the Fermi-Dirac and Bose-Einstein distributions in statistical mechanics.
+      </p>
+
+      <h2 id="harmonic-oscillator">Quantum Harmonic Oscillator</h2>
+      <p>
+        The quantum harmonic oscillator describes a particle in a parabolic potential V(x) = (1/2)m&omega;<sup>2</sup>x<sup>2</sup>, where &omega; is the classical angular frequency. This is one of the most important systems in quantum mechanics because any smooth potential near a minimum can be approximated as parabolic, and because the harmonic oscillator forms the mathematical foundation of <a href="quantum-field-theory.html">quantum field theory</a>.
+      </p>
+      <p>
+        The time-independent Schr&ouml;dinger equation for the harmonic oscillator is:
+      </p>
+      <span class="equation">
+        [&minus;&hbar;<sup>2</sup>/(2m) d<sup>2</sup>/dx<sup>2</sup> + (1/2)m&omega;<sup>2</sup>x<sup>2</sup>] &phi;(x) = E&phi;(x)
+      </span>
+      <p>
+        This can be solved elegantly using the algebraic (ladder operator) method introduced by Dirac. Define dimensionless raising and lowering operators:
+      </p>
+      <span class="equation">
+        a<sup>&dagger;</sup> = (1/&radic;2)(x/x<sub>0</sub> &minus; ip/p<sub>0</sub>), &nbsp; a = (1/&radic;2)(x/x<sub>0</sub> + ip/p<sub>0</sub>)
+      </span>
+      <p>
+        where x<sub>0</sub> = (&hbar;/m&omega;)<sup>1/2</sup> is the characteristic length scale. The Hamiltonian becomes H = &hbar;&omega;(a<sup>&dagger;</sup>a + 1/2) = &hbar;&omega;(N + 1/2), where N = a<sup>&dagger;</sup>a is the number operator. The energy eigenvalues are:
+      </p>
+      <span class="equation">
+        E<sub>n</sub> = &hbar;&omega;(n + 1/2), &nbsp; n = 0, 1, 2, 3, ...
+      </span>
+      <p>
+        The energy levels are equally spaced by &hbar;&omega;, with a ground state energy of &hbar;&omega;/2 (the zero-point energy). The raising operator a<sup>&dagger;</sup> increases the quantum number by 1, while the lowering operator a decreases it. The ground state |0&rang; is annihilated by a: a|0&rang; = 0. All excited states can be built from the ground state: |n&rang; = (a<sup>&dagger;</sup>)<sup>n</sup>/(n!)<sup>1/2</sup>|0&rang;.
+      </p>
+      <p>
+        The wave functions for the quantum harmonic oscillator involve Hermite polynomials H<sub>n</sub>(x/x<sub>0</sub>):
+      </p>
+      <span class="equation">
+        &phi;<sub>n</sub>(x) = (1/&radic;(2<sup>n</sup>n!)) (1/(&pi;x<sub>0</sub><sup>2</sup>))<sup>1/4</sup> H<sub>n</sub>(x/x<sub>0</sub>) exp(&minus;x<sup>2</sup>/2x<sub>0</sub><sup>2</sup>)
+      </span>
+      <p>
+        In quantum field theory, the modes of a quantized field each behave as harmonic oscillators, and the creation and annihilation operators a<sup>&dagger;</sup> and a become the operators that create and destroy field quanta (particles). The vacuum state of the field corresponds to the ground state of all oscillator modes, and the zero-point energies of all modes sum to the vacuum energy of the field.
+      </p>
+
+      <h2 id="hydrogen-atom">Hydrogen Atom</h2>
+      <p>
+        The hydrogen atom &mdash; a proton and an electron interacting via the Coulomb potential &mdash; is the most important application of the Schr&ouml;dinger equation. It is the simplest atom and the only one that can be solved exactly. The solutions not only explain the observed hydrogen spectrum but provide the conceptual framework for understanding all of atomic physics and chemistry.
+      </p>
+      <p>
+        In the center-of-mass frame (approximating the proton as infinitely massive), the Schr&ouml;dinger equation for the electron in the Coulomb potential V(r) = &minus;e<sup>2</sup>/(4&pi;&epsilon;<sub>0</sub>r) is:
+      </p>
+      <span class="equation">
+        [&minus;&hbar;<sup>2</sup>/(2m<sub>e</sub>) &nabla;<sup>2</sup> &minus; e<sup>2</sup>/(4&pi;&epsilon;<sub>0</sub>r)] &phi;(r,&theta;,&phi;) = E &phi;(r,&theta;,&phi;)
+      </span>
+      <p>
+        Because the potential has spherical symmetry, this equation separates in spherical coordinates (r, &theta;, &phi;) into a radial equation and angular equations. The angular solutions are the spherical harmonics Y<sub>l</sub><sup>m</sup>(&theta;, &phi;), which are common to all spherically symmetric potentials. They are characterized by two quantum numbers: the orbital angular momentum quantum number l = 0, 1, 2, ... and the magnetic quantum number m = &minus;l, &minus;l+1, ..., l&minus;1, l.
+      </p>
+      <p>
+        The radial equation yields normalizable solutions only for discrete negative energy values, the bound states:
+      </p>
+      <span class="equation">
+        E<sub>n</sub> = &minus;m<sub>e</sub>e<sup>4</sup> / (2&hbar;<sup>2</sup>(4&pi;&epsilon;<sub>0</sub>)<sup>2</sup>n<sup>2</sup>) = &minus;13.6 eV / n<sup>2</sup>
+      </span>
+      <p>
+        where n = 1, 2, 3, ... is the principal quantum number. These are the famous Bohr energy levels, now derived rigorously from the Schr&ouml;dinger equation rather than from Bohr's ad hoc quantization conditions. For each n, the orbital angular momentum quantum number is restricted to l = 0, 1, ..., n&minus;1. The total degeneracy of level n is n<sup>2</sup> (or 2n<sup>2</sup> including electron spin).
+      </p>
+      <p>
+        The complete wave functions are &phi;<sub>nlm</sub>(r, &theta;, &phi;) = R<sub>nl</sub>(r) Y<sub>l</sub><sup>m</sup>(&theta;, &phi;), where R<sub>nl</sub>(r) are the radial wave functions involving associated Laguerre polynomials. The ground state wave function (n=1, l=0, m=0) is:
+      </p>
+      <span class="equation">
+        &phi;<sub>100</sub>(r) = (1/&radic;&pi;)(1/a<sub>0</sub>)<sup>3/2</sup> e<sup>&minus;r/a<sub>0</sub></sup>
+      </span>
+      <p>
+        where a<sub>0</sub> = 4&pi;&epsilon;<sub>0</sub>&hbar;<sup>2</sup>/(m<sub>e</sub>e<sup>2</sup>) &asymp; 0.529 &#8491; is the Bohr radius, the natural length scale of atomic physics. The ground state is spherically symmetric and has a probability density that is maximum at the nucleus (r = 0), unlike the Bohr model where the electron orbits at a fixed radius a<sub>0</sub>. The most probable radius &mdash; the maximum of the radial probability distribution P(r) = r<sup>2</sup>|R<sub>10</sub>(r)|<sup>2</sup> &mdash; is a<sub>0</sub>, recovering the Bohr radius.
+      </p>
+      <p>
+        The quantum number l represents the orbital angular momentum magnitude L = &hbar;[l(l+1)]<sup>1/2</sup>, and m represents the z-component L<sub>z</sub> = m&hbar;. The spatial quantization of angular momentum (only discrete values of L<sub>z</sub> are allowed for a given l) was directly demonstrated by the Stern-Gerlach experiment (1922), which observed discrete deflections of silver atoms in an inhomogeneous magnetic field. The shapes of atomic orbitals (s, p, d, f for l = 0, 1, 2, 3) are directly given by |Y<sub>l</sub><sup>m</sup>(&theta;, &phi;)|<sup>2</sup> and determine the geometry of chemical bonds.
+      </p>
+
+      <h2 id="tunneling">Quantum Tunneling</h2>
+      <p>
+        One of the most striking predictions of the Schr&ouml;dinger equation is quantum tunneling: a quantum particle can penetrate through a potential energy barrier that would be classically forbidden (where the total energy is less than the potential energy). This has no classical analog &mdash; a classical ball cannot roll over a hill unless it has enough kinetic energy to reach the top.
+      </p>
+      <p>
+        For a particle incident on a rectangular potential barrier of height V<sub>0</sub> and width d (with total energy E &lt; V<sub>0</sub>), the wave function inside the barrier decays exponentially rather than oscillating: &phi; &propto; e<sup>&minus;&kappa;x</sup> where &kappa; = [2m(V<sub>0</sub>&minus;E)]<sup>1/2</sup>/&hbar;. However, the wave function does not go to zero inside the barrier and can emerge on the far side. The transmission probability (tunneling probability) is:
+      </p>
+      <span class="equation">
+        T &asymp; exp(&minus;2&kappa;d) = exp(&minus;2d[2m(V<sub>0</sub>&minus;E)]<sup>1/2</sup>/&hbar;)
+      </span>
+      <p>
+        for a wide barrier (&kappa;d &gg; 1). This exponential dependence on the barrier width d and the square root of the energy deficit (V<sub>0</sub> &minus; E) characterizes tunneling. Even tiny changes in these parameters can dramatically change the tunneling rate.
+      </p>
+      <p>
+        Quantum tunneling has profound consequences throughout physics and chemistry. Nuclear fusion in the Sun occurs at temperatures far below what would classically be needed to overcome the Coulomb barrier between nuclei; tunneling is essential for making solar energy possible at the temperatures of stellar cores. Alpha decay of radioactive nuclei occurs when an alpha particle tunnels out of the nuclear potential well. The scanning tunneling microscope (STM), which images individual atoms on surfaces, works by measuring the exponentially sensitive tunneling current between a sharp tip and the surface. Tunnel diodes exploit tunneling for high-frequency electronics. Many enzyme-catalyzed reactions in biochemistry involve proton or electron tunneling.
+      </p>
+
+      <h2 id="many-body">Many-Body Schr&ouml;dinger Equation</h2>
+      <p>
+        For a system of N particles, the Schr&ouml;dinger equation is a partial differential equation in 3N spatial dimensions, making it exponentially complex to solve as N increases. For N electrons in an atom or molecule (each interacting with the nuclei and with all other electrons), the full Hamiltonian includes all pairwise Coulomb interactions:
+      </p>
+      <span class="equation">
+        H = &sum;<sub>i=1</sub><sup>N</sup> [&minus;&hbar;<sup>2</sup>/(2m) &nabla;<sub>i</sub><sup>2</sup> + V<sub>ext</sub>(<b>r</b><sub>i</sub>)] + &sum;<sub>i&lt;j</sub> e<sup>2</sup>/(4&pi;&epsilon;<sub>0</sub>|<b>r</b><sub>i</sub>&minus;<b>r</b><sub>j</sub>|)
+      </span>
+      <p>
+        Exact solutions exist only for one- and two-electron systems (hydrogen and helium with approximations). For larger systems, approximate methods are required. The Hartree-Fock method approximates the many-body wave function as a single Slater determinant (an antisymmetrized product of single-particle wave functions), capturing the Pauli exclusion principle but neglecting electron correlations. Post-Hartree-Fock methods (configuration interaction, coupled cluster) systematically improve upon this by including correlations.
+      </p>
+      <p>
+        Density functional theory (DFT), developed by Hohenberg, Kohn, and Sham in the 1960s, provides a practical framework for solving the many-electron problem. The Hohenberg-Kohn theorem states that the ground state energy is a unique functional of the electron density n(<b>r</b>) alone, reducing the 3N-dimensional problem to a 3-dimensional one. The Kohn-Sham equations replace the interacting many-electron system with an effective system of non-interacting electrons in an effective potential that incorporates exchange and correlation effects. DFT is the workhorse of modern quantum chemistry and condensed matter physics, enabling first-principles calculations for systems with hundreds to thousands of atoms.
+      </p>
+
+      <h2 id="interpretations">Interpretations and Measurement</h2>
+      <p>
+        The measurement problem &mdash; how and why the wave function appears to collapse to a definite value upon measurement &mdash; is one of the deepest unresolved conceptual issues in quantum mechanics. Different interpretations offer different answers, and the debate continues among physicists and philosophers of science.
+      </p>
+      <p>
+        The Copenhagen interpretation, associated with Niels Bohr and Werner Heisenberg, holds that the wave function is a mathematical tool for calculating probabilities of measurement outcomes, and that it is not meaningful to ask what the system is doing between measurements. Quantum mechanics is inherently probabilistic, and the wave function collapses upon measurement to the measured eigenstate. This view dominated physics for decades and remains widely used in practice.
+      </p>
+      <p>
+        The many-worlds interpretation, proposed by Hugh Everett in 1957, denies that wave function collapse occurs. Instead, at each measurement, the universe splits into multiple branches corresponding to each possible outcome, all equally real. The Schr&ouml;dinger equation holds universally, including for measurement processes, and there is no special role for observers. This interpretation is favored by some physicists for its mathematical elegance but raises deep questions about the meaning of probability in a deterministic theory.
+      </p>
+      <p>
+        Decoherence, studied extensively since the 1980s, provides a partial resolution of the measurement problem within quantum mechanics itself. Interaction with the environment (a heat bath, a measuring apparatus) causes quantum superpositions to appear classical through entanglement with environmental degrees of freedom. The quantum coherence between different possible outcomes becomes practically unobservable on macroscopic timescales, explaining why we never see macroscopic superpositions. Decoherence does not by itself solve the measurement problem (it does not select which outcome actually occurs) but it explains the emergence of classical behavior from quantum mechanics.
+      </p>
+
+      <h2 id="see-also">See Also</h2>
+      <ul class="see-also-list">
+        <li><a href="quantum-mechanics.html">Quantum Mechanics</a></li>
+        <li><a href="uncertainty-principle.html">Uncertainty Principle</a></li>
+        <li><a href="wave-particle-duality.html">Wave-Particle Duality</a></li>
+        <li><a href="quantum-tunneling.html">Quantum Tunneling</a></li>
+        <li><a href="quantum-entanglement.html">Quantum Entanglement</a></li>
+        <li><a href="quantum-field-theory.html">Quantum Field Theory</a></li>
+        <li><a href="quantum-computing.html">Quantum Computing</a></li>
+        <li><a href="particle-physics.html">Particle Physics</a></li>
+      </ul>
+
+      <h2 id="references">References</h2>
+      <div class="references">
+        <p>Schr&ouml;dinger, E. (1926). "Quantisierung als Eigenwertproblem." <em>Annalen der Physik</em> 79: 361&ndash;376; 489&ndash;527; 80: 437&ndash;490; 81: 109&ndash;139.</p>
+        <p>Griffiths, D.J. (2018). <em>Introduction to Quantum Mechanics</em>, 3rd ed. Cambridge University Press.</p>
+        <p>Shankar, R. (2012). <em>Principles of Quantum Mechanics</em>, 2nd ed. Springer.</p>
+        <p>Cohen-Tannoudji, C., Diu, B. &amp; Lalo&euml;, F. (1977). <em>Quantum Mechanics</em>, Vol. 1 &amp; 2. Wiley-Interscience.</p>
+        <p>Dirac, P.A.M. (1958). <em>The Principles of Quantum Mechanics</em>, 4th ed. Oxford University Press.</p>
+        <p>Heisenberg, W. (1927). "&Uuml;ber den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik." <em>Zeitschrift f&uuml;r Physik</em> 43(3&ndash;4): 172&ndash;198.</p>
+        <p>Born, M. (1926). "Zur Quantenmechanik der Sto&szlig;vorg&auml;nge." <em>Zeitschrift f&uuml;r Physik</em> 37(12): 863&ndash;867.</p>
+        <p>Zurek, W.H. (2003). "Decoherence, einselection, and the quantum origins of the classical." <em>Reviews of Modern Physics</em> 75(3): 715&ndash;775.</p>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Physics Wiki &mdash; A static educational resource. Content is for informational purposes only.
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Computing - Physics Wiki</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-banner">
+    <div>
+      <a href="index.html" class="site-banner__logo">&#9883; Physics Wiki</a>
+      <span class="site-banner__tagline">The open encyclopedia of physics</span>
+    </div>
+    <nav class="site-banner__nav">
+      <a href="black-holes.html">Black Holes</a>
+      <a href="quantum-mechanics.html">Quantum Mechanics</a>
+      <a href="gravity.html">Gravity</a>
+    </nav>
+  </header>
+
+  <div class="page-wrapper">
+    <aside class="sidebar">
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Cosmology &amp; Astrophysics</div>
+        <ul class="sidebar__list">
+          <li><a href="black-holes.html">Black Holes</a></li>
+          <li><a href="neutron-stars.html">Neutron Stars</a></li>
+          <li><a href="hawking-radiation.html">Hawking Radiation</a></li>
+          <li><a href="black-hole-thermodynamics.html">Black Hole Thermodynamics</a></li>
+          <li><a href="wormholes.html">Wormholes</a></li>
+          <li><a href="big-bang.html">The Big Bang</a></li>
+          <li><a href="cosmology.html">Cosmology</a></li>
+          <li><a href="cosmic-microwave-background.html">Cosmic Microwave Background</a></li>
+          <li><a href="dark-matter.html">Dark Matter</a></li>
+          <li><a href="dark-energy.html">Dark Energy</a></li>
+        </ul>
+      </div>
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Quantum Physics</div>
+        <ul class="sidebar__list">
+          <li><a href="quantum-mechanics.html">Quantum Mechanics</a></li>
+          <li><a href="quantum-entanglement.html">Quantum Entanglement</a></li>
+          <li><a href="quantum-tunneling.html">Quantum Tunneling</a></li>
+          <li><a href="wave-particle-duality.html">Wave-Particle Duality</a></li>
+          <li><a href="uncertainty-principle.html">Uncertainty Principle</a></li>
+          <li><a href="schrodinger-equation.html">Schr&ouml;dinger Equation</a></li>
+          <li><a href="quantum-field-theory.html">Quantum Field Theory</a></li>
+          <li><a href="quantum-chromodynamics.html">Quantum Chromodynamics</a></li>
+          <li><a href="quantum-computing.html" class="active">Quantum Computing</a></li>
+        </ul>
+      </div>
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Gravity &amp; Relativity</div>
+        <ul class="sidebar__list">
+          <li><a href="gravity.html">Gravity</a></li>
+          <li><a href="general-relativity.html">General Relativity</a></li>
+          <li><a href="special-relativity.html">Special Relativity</a></li>
+          <li><a href="spacetime.html">Spacetime</a></li>
+          <li><a href="time-dilation.html">Time Dilation</a></li>
+          <li><a href="gravitational-waves.html">Gravitational Waves</a></li>
+        </ul>
+      </div>
+      <div class="sidebar__section">
+        <div class="sidebar__heading">Particles &amp; Forces</div>
+        <ul class="sidebar__list">
+          <li><a href="standard-model.html">The Standard Model</a></li>
+          <li><a href="particle-physics.html">Particle Physics</a></li>
+          <li><a href="nuclear-physics.html">Nuclear Physics</a></li>
+          <li><a href="electromagnetism.html">Electromagnetism</a></li>
+          <li><a href="string-theory.html">String Theory</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="content">
+      <h1 class="article-title">Quantum Computing</h1>
+
+      <div class="infobox">
+        <div class="infobox__title">Quantum Computing</div>
+        <table>
+          <tr><th>Field</th><td>Quantum information science</td></tr>
+          <tr><th>Theoretical foundations</th><td>Quantum mechanics, information theory</td></tr>
+          <tr><th>Key concepts</th><td>Qubit, superposition, entanglement</td></tr>
+          <tr><th>Key algorithms</th><td>Shor's (factoring), Grover's (search)</td></tr>
+          <tr><th>Hardware platforms</th><td>Superconducting, trapped ion, photonic, silicon spin</td></tr>
+          <tr><th>Key challenge</th><td>Decoherence, error correction</td></tr>
+          <tr><th>Theoretical model</th><td>Quantum circuit model, quantum Turing machine</td></tr>
+          <tr><th>First general theory</th><td>Deutsch, 1985; Feynman, 1982</td></tr>
+        </table>
+      </div>
+
+      <p>
+        <strong>Quantum computing</strong> is a paradigm of computation that exploits the principles of <a href="quantum-mechanics.html">quantum mechanics</a> &mdash; superposition, <a href="quantum-entanglement.html">entanglement</a>, and quantum interference &mdash; to process information in fundamentally new ways. While classical computers manipulate bits that are either 0 or 1, quantum computers use quantum bits (qubits) that can exist in superpositions of 0 and 1 simultaneously. Certain computational problems that are intractable for classical computers can, in principle, be solved exponentially faster on a quantum computer.
+      </p>
+      <p>
+        The theoretical foundations of quantum computing were laid by Richard Feynman, who argued in 1982 that classical computers are inherently inefficient at simulating quantum systems, and that a quantum computer would be needed for this task. David Deutsch formulated the first rigorous model of quantum computation in 1985, introducing the quantum Turing machine and demonstrating a problem that a quantum computer could solve faster than any classical computer. The field gained enormous momentum with the discovery of Shor's algorithm for integer factorization (1994) and Grover's algorithm for database search (1996), which demonstrated concrete computational advantages over the best known classical algorithms.
+      </p>
+
+      <div class="toc">
+        <div class="toc__title">Contents</div>
+        <ol class="toc__list">
+          <li><a href="#qubits">Qubits and Quantum States</a></li>
+          <li><a href="#superposition">Superposition</a></li>
+          <li><a href="#entanglement">Entanglement as a Computational Resource</a></li>
+          <li><a href="#quantum-gates">Quantum Gates and Circuits</a></li>
+          <li><a href="#shors-algorithm">Shor's Algorithm</a></li>
+          <li><a href="#grovers-algorithm">Grover's Algorithm</a></li>
+          <li><a href="#decoherence">Decoherence and Noise</a></li>
+          <li><a href="#error-correction">Quantum Error Correction</a></li>
+          <li><a href="#superconducting">Superconducting Qubits</a></li>
+          <li><a href="#trapped-ion">Trapped Ion Quantum Computers</a></li>
+          <li><a href="#photonic">Photonic Quantum Computing</a></li>
+          <li><a href="#quantum-advantage">Quantum Advantage and Applications</a></li>
+          <li><a href="#see-also">See Also</a></li>
+          <li><a href="#references">References</a></li>
+        </ol>
+      </div>
+
+      <h2 id="qubits">Qubits and Quantum States</h2>
+      <p>
+        The fundamental unit of quantum information is the qubit (quantum bit). A classical bit is a physical system that can be in one of two states, conventionally labeled 0 and 1. A qubit is a quantum system with a two-dimensional Hilbert space, spanned by two orthonormal basis states conventionally written |0&rang; and |1&rang; in Dirac notation (the computational basis). Unlike a classical bit, a qubit can exist in any superposition of these basis states.
+      </p>
+      <p>
+        The general state of a single qubit is:
+      </p>
+      <span class="equation">
+        |&psi;&rang; = &alpha;|0&rang; + &beta;|1&rang;
+      </span>
+      <p>
+        where &alpha; and &beta; are complex numbers satisfying the normalization condition |&alpha;|<sup>2</sup> + |&beta;|<sup>2</sup> = 1. The probabilities of measuring 0 or 1 when the qubit is measured in the computational basis are |&alpha;|<sup>2</sup> and |&beta;|<sup>2</sup> respectively. A qubit state can be visualized geometrically as a point on the Bloch sphere: a unit sphere in 3D where the north and south poles correspond to |0&rang; and |1&rang;, and any point on the surface represents a valid qubit state.
+      </p>
+      <p>
+        The state space of n qubits is a 2<sup>n</sup>-dimensional Hilbert space, spanned by the 2<sup>n</sup> computational basis states |0...00&rang;, |0...01&rang;, ..., |1...11&rang;. A general n-qubit state is a superposition of all 2<sup>n</sup> basis states:
+      </p>
+      <span class="equation">
+        |&psi;&rang; = &sum;<sub>x=0</sub><sup>2<sup>n</sup>&minus;1</sup> &alpha;<sub>x</sub> |x&rang;
+      </span>
+      <p>
+        with &sum;<sub>x</sub> |&alpha;<sub>x</sub>|<sup>2</sup> = 1. Specifying an arbitrary n-qubit state requires 2<sup>n</sup> complex amplitudes, an amount of classical information that grows exponentially with n. For 300 qubits, this would exceed the number of atoms in the observable universe. This exponentially large state space is one reason quantum computers can, in principle, explore all 2<sup>n</sup> computational paths simultaneously &mdash; though crucially, extracting information from the final state requires careful algorithm design to ensure that useful outputs are obtained with high probability.
+      </p>
+      <p>
+        Physical implementations of qubits must satisfy several demanding requirements, summarized by the DiVincenzo criteria: the qubit states must be well-defined and initializable; the qubits must be isolated from their environment long enough to perform computations (long coherence times); universal quantum gates must be implementable with high fidelity; qubits must be measurable; and qubits must be able to exchange quantum information between different parts of a computer. These criteria are stringent and represent the central engineering challenge of building practical quantum computers.
+      </p>
+
+      <h2 id="superposition">Superposition</h2>
+      <p>
+        Quantum superposition is the property that a quantum system can exist in multiple states simultaneously until it is measured. For a qubit, being in a superposition (&alpha;|0&rang; + &beta;|1&rang;) does not mean the qubit is secretly in one state or the other without our knowledge &mdash; it means the qubit genuinely has no definite value until measured. This is verified by interference experiments: two paths from the same initial state to the same final state can interfere constructively or destructively depending on their relative phase, demonstrating that both paths were simultaneously taken.
+      </p>
+      <p>
+        The Hadamard gate, one of the most important single-qubit gates, creates superpositions from computational basis states:
+      </p>
+      <span class="equation">
+        H|0&rang; = (|0&rang; + |1&rang;)/&radic;2 &equiv; |+&rang;, &nbsp; H|1&rang; = (|0&rang; &minus; |1&rang;)/&radic;2 &equiv; |&minus;&rang;
+      </span>
+      <p>
+        Applying a Hadamard gate to each of n qubits initialized in state |0...0&rang; produces an equal superposition of all 2<sup>n</sup> computational basis states:
+      </p>
+      <span class="equation">
+        H<sup>&otimes;n</sup>|0&rang;<sup>&otimes;n</sup> = (1/&radic;2<sup>n</sup>) &sum;<sub>x=0</sub><sup>2<sup>n</sup>&minus;1</sup> |x&rang;
+      </span>
+      <p>
+        This state, created in n steps, represents a uniform superposition over all 2<sup>n</sup> possible inputs. A quantum algorithm can then apply a unitary transformation that depends on the computational problem, effectively evaluating a function on all 2<sup>n</sup> inputs simultaneously &mdash; a form of quantum parallelism. However, simply measuring this state gives a random input with uniform probability; the art of quantum algorithm design lies in using interference to amplify the amplitude of the desired answer and suppress the amplitudes of wrong answers.
+      </p>
+      <p>
+        The power of superposition must be contrasted with classical probabilistic computation. A classical probabilistic computer can also be in a "superposition" of states described by a probability distribution. The crucial difference is that quantum amplitudes are complex numbers and can interfere: two probability amplitudes can cancel (destructive interference) or reinforce (constructive interference) each other. Classical probabilities are always non-negative and cannot cancel. This ability to exploit interference is the key resource that gives quantum computers their potential advantage.
+      </p>
+
+      <h2 id="entanglement">Entanglement as a Computational Resource</h2>
+      <p>
+        <a href="quantum-entanglement.html">Quantum entanglement</a> is a form of quantum correlation between two or more qubits that has no classical analog. A multi-qubit state is entangled if it cannot be written as a product of individual qubit states. The simplest example is the Bell state (or EPR pair):
+      </p>
+      <span class="equation">
+        |&Phi;<sup>+</sup>&rang; = (|00&rang; + |11&rang;)/&radic;2
+      </span>
+      <p>
+        In this state, neither qubit individually has a definite value (each is in an equal superposition of 0 and 1), yet the two qubits are perfectly correlated: measuring the first qubit gives 0 or 1 with equal probability, but whichever result is obtained, the second qubit is guaranteed to have the same value. This correlation is stronger than any classical correlation: it violates Bell inequalities, meaning it cannot be explained by any local hidden variable theory.
+      </p>
+      <p>
+        Entanglement serves as a key resource in quantum computation in several ways. Many quantum algorithms, including Shor's algorithm, create and exploit multi-qubit entanglement during their execution. Quantum teleportation uses a shared Bell pair plus two classical bits to transmit an arbitrary qubit state from one location to another, without physically sending the qubit. Quantum superdense coding uses a shared Bell pair to transmit two classical bits of information by sending only one qubit, achieving a factor of two advantage over classical communication.
+      </p>
+      <p>
+        Entanglement also plays a crucial role in quantum error correction: multiple physical qubits are entangled in such a way that errors on individual qubits can be detected and corrected without measuring (and thus disturbing) the encoded logical qubit. The entanglement structure of quantum error correcting codes is what makes it possible to protect quantum information from decoherence.
+      </p>
+      <p>
+        Measurement-based quantum computation (MBQC), also known as one-way quantum computation, offers an alternative model in which a large entangled state (a cluster state) is prepared first, and computation proceeds by adaptively measuring individual qubits in chosen bases. The entanglement in the cluster state drives the computation, and classical logic determines which measurements to perform based on previous results. MBQC is universal &mdash; any quantum circuit can be implemented &mdash; and is particularly well-suited to photonic implementations where entangling gates are difficult to implement deterministically.
+      </p>
+
+      <h2 id="quantum-gates">Quantum Gates and Circuits</h2>
+      <p>
+        The quantum circuit model is the standard computational model for quantum algorithms. In this model, qubits are initialized, transformed by a sequence of quantum gates (unitary operations), and finally measured. Quantum gates are the quantum analogs of classical logic gates, but with important differences: they must be reversible (as they are unitary), and they can create and manipulate superpositions and entanglement.
+      </p>
+      <p>
+        Single-qubit gates are 2 &times; 2 unitary matrices acting on the qubit's two-dimensional Hilbert space. The Pauli gates are the most fundamental:
+      </p>
+      <span class="equation">
+        X = [[0, 1], [1, 0]], &nbsp; Y = [[0, &minus;i], [i, 0]], &nbsp; Z = [[1, 0], [0, &minus;1]]
+      </span>
+      <p>
+        The X gate (quantum NOT) flips |0&rang; to |1&rang; and vice versa. The Z gate applies a phase flip, leaving |0&rang; unchanged and mapping |1&rang; to &minus;|1&rang;. The Y gate combines bit flip and phase flip. The Hadamard gate H = (X + Z)/&radic;2 creates superpositions. The phase gate S and T gates apply phase rotations by &pi;/2 and &pi;/4 respectively and are essential for achieving universality.
+      </p>
+      <p>
+        Two-qubit gates create entanglement and are necessary for universal quantum computation. The CNOT (Controlled-NOT) gate applies a bit flip to the target qubit if and only if the control qubit is |1&rang;. Together with arbitrary single-qubit rotations, the CNOT gate forms a universal gate set &mdash; any unitary operation on n qubits can be approximated to arbitrary precision using a sequence of CNOT gates and single-qubit rotations (the Solovay-Kitaev theorem guarantees this can be done efficiently). The Toffoli gate (controlled-controlled-NOT) acts on three qubits and together with Hadamard is also universal.
+      </p>
+      <p>
+        A quantum circuit is described by a sequence of gate operations, represented as a diagram with horizontal lines for qubits (running left to right in time) and gate symbols inserted where operations are applied. The depth of a circuit (the number of sequential gate layers) determines the required coherence time, while the width (number of qubits) determines the hardware resources needed. Minimizing circuit depth and qubit count while implementing a given algorithm is a major focus of quantum compiler research.
+      </p>
+
+      <h2 id="shors-algorithm">Shor's Algorithm</h2>
+      <p>
+        Shor's algorithm, published by Peter Shor in 1994, is a quantum algorithm for integer factorization that runs in polynomial time &mdash; specifically, in O(log<sup>3</sup> N) quantum gates where N is the number to be factored. The best known classical algorithm, the general number field sieve, runs in sub-exponential but super-polynomial time: O(exp(c (log N)<sup>1/3</sup>(log log N)<sup>2/3</sup>)). This exponential speedup has profound cryptographic implications: the security of RSA encryption, which protects much of internet communication, relies on the computational hardness of factoring large numbers on classical computers.
+      </p>
+      <p>
+        Shor's algorithm reduces the factoring problem to order-finding: given integers x and N with gcd(x, N) = 1, find the smallest positive integer r such that x<sup>r</sup> &equiv; 1 (mod N). The quantum speedup comes from the quantum phase estimation algorithm, which uses quantum Fourier transform (QFT) to find the period r efficiently.
+      </p>
+      <p>
+        The quantum Fourier transform is the quantum analog of the discrete Fourier transform. For an n-qubit quantum state, QFT maps the computational basis state |j&rang; to:
+      </p>
+      <span class="equation">
+        QFT|j&rang; = (1/&radic;2<sup>n</sup>) &sum;<sub>k=0</sub><sup>2<sup>n</sup>&minus;1</sup> e<sup>2&pi;ijk/2<sup>n</sup></sup> |k&rang;
+      </span>
+      <p>
+        The classical DFT requires O(N log N) operations (fast Fourier transform); the QFT requires only O(n<sup>2</sup>) = O(log<sup>2</sup> N) quantum gates, an exponential speedup. The QFT is the key subroutine not only in Shor's algorithm but in many other quantum algorithms including quantum phase estimation and quantum simulation.
+      </p>
+      <p>
+        The order-finding step of Shor's algorithm works as follows. Prepare a superposition of all values of a: (1/&radic;Q) &sum;<sub>a=0</sub><sup>Q&minus;1</sup> |a&rang;|0&rang;. Apply a quantum circuit that computes x<sup>a</sup> mod N into the second register: (1/&radic;Q) &sum;<sub>a=0</sub><sup>Q&minus;1</sup> |a&rang;|x<sup>a</sup> mod N&rang;. Measure the second register, which collapses the first register to a superposition of all values of a that give the same value of x<sup>a</sup> mod N &mdash; these are spaced by the order r. Applying the QFT to the first register then reveals the order r from the resulting interference pattern.
+      </p>
+      <p>
+        Factoring large numbers relevant to cryptography (1024 to 4096 bits) would require millions of high-fidelity logical qubits with error correction, far beyond current capabilities. Resource estimates suggest that breaking 2048-bit RSA would require approximately 4000 logical qubits running for 8 hours, which in turn would require millions of physical qubits with current error rates. This remains far in the future with present technology, but has motivated the development of post-quantum cryptography: encryption schemes secure against both classical and quantum attacks.
+      </p>
+
+      <h2 id="grovers-algorithm">Grover's Algorithm</h2>
+      <p>
+        Grover's algorithm, developed by Lov Grover in 1996, solves the problem of searching an unstructured database of N items for a marked item in O(&radic;N) quantum oracle queries. The best classical algorithm requires O(N) queries in the worst case. While this is a quadratic rather than exponential speedup, it is provably optimal &mdash; no quantum algorithm can search an unstructured database in fewer than O(&radic;N) queries &mdash; and the quadratic speedup can be practically significant for large N.
+      </p>
+      <p>
+        The algorithm initializes n = log<sub>2</sub> N qubits in an equal superposition of all N states using Hadamard gates. It then repeatedly applies the Grover iteration (oracle + diffusion operator). The oracle O<sub>f</sub> applies a phase flip to the marked state: O<sub>f</sub>|x&rang; = &minus;|x&rang; if f(x) = 1 (marked), and |x&rang; otherwise. The diffusion operator (inversion about the average) is:
+      </p>
+      <span class="equation">
+        D = 2|s&rang;&lang;s| &minus; I, &nbsp; where |s&rang; = (1/&radic;N) &sum;<sub>x</sub> |x&rang;
+      </span>
+      <p>
+        Each Grover iteration rotates the state vector by 2&theta; in the two-dimensional subspace spanned by the marked state and the equal superposition, where sin(&theta;) = 1/&radic;N. After O(&radic;N) iterations, the state is approximately aligned with the marked state and measurement gives the answer with high probability.
+      </p>
+      <p>
+        Grover's algorithm has broad applications beyond database search. It provides quadratic speedups for any problem that can be formulated as a search or verification problem. Examples include: finding a solution to a system of equations, searching for a specific pattern in data, solving NP-complete optimization problems (with a quadratic speedup in exhaustive search), and computing cryptographic hash inversions. Amplitude amplification, a generalization of Grover's algorithm, is a meta-algorithm that accelerates any quantum algorithm by a factor of &radic;p, where p is the probability of success of the underlying algorithm.
+      </p>
+
+      <h2 id="decoherence">Decoherence and Noise</h2>
+      <p>
+        Decoherence is the process by which a quantum system loses its quantum coherence &mdash; its ability to maintain superpositions and entanglement &mdash; through interactions with its environment. It is the primary obstacle to building practical quantum computers. Every physical qubit interacts to some degree with its surroundings (electromagnetic fields, thermal phonons, other qubits, cosmic rays), causing the delicate quantum state to be scrambled. The timescale over which coherence is lost is called the coherence time T<sub>2</sub> (or dephasing time); the timescale over which the qubit relaxes from the excited state |1&rang; to the ground state |0&rang; is T<sub>1</sub> (the energy relaxation time).
+      </p>
+      <p>
+        Decoherence can be understood through the formalism of open quantum systems. The qubit (system) is coupled to a many-body environment (bath). Tracing over the environmental degrees of freedom, the qubit's density matrix &rho; evolves according to the Lindblad master equation:
+      </p>
+      <span class="equation">
+        d&rho;/dt = &minus;(i/&hbar;)[H, &rho;] + &sum;<sub>k</sub> &gamma;<sub>k</sub>(L<sub>k</sub>&rho;L<sub>k</sub><sup>&dagger;</sup> &minus; (1/2){L<sub>k</sub><sup>&dagger;</sup>L<sub>k</sub>, &rho;})
+      </span>
+      <p>
+        where L<sub>k</sub> are Lindblad jump operators describing different error channels (bit flips, phase flips, amplitude damping) and &gamma;<sub>k</sub> are the corresponding rates. The physical error rate per gate, typically expressed as 1 &minus; F where F is the gate fidelity, must be kept below the fault-tolerance threshold (approximately 10<sup>&minus;3</sup> to 10<sup>&minus;2</sup> depending on the error correction code) for scalable quantum computation.
+      </p>
+      <p>
+        Different noise types have different physical origins and different effects on quantum algorithms. Bit flip errors (X errors) flip |0&rang; to |1&rang; and vice versa. Phase flip errors (Z errors) change the relative phase between |0&rang; and |1&rang; components and are particularly dangerous for algorithms that rely on interference. Depolarizing noise applies a random Pauli error (X, Y, or Z) with equal probability. Coherent errors, caused by systematic miscalibration of gates, accumulate coherently and can be harder to correct than incoherent noise.
+      </p>
+      <p>
+        Several strategies mitigate decoherence. Dynamical decoupling sequences apply rapid pulses that time-average the qubit-environment interaction to zero, extending effective coherence times. Operating at millikelvin temperatures (as in superconducting systems) dramatically reduces thermal noise. Careful shielding of qubits from electromagnetic interference reduces error rates. Ultimately, however, quantum error correction is needed to correct residual errors in fault-tolerant quantum computation.
+      </p>
+
+      <h2 id="error-correction">Quantum Error Correction</h2>
+      <p>
+        Quantum error correction (QEC) is the set of techniques that protect quantum information from the effects of decoherence and gate errors. Classical error correction works by redundantly encoding information: store each bit three times (001 or 111 instead of 0 or 1), and majority vote corrects any single bit flip. Quantum error correction faces additional challenges: it is forbidden to copy a qubit (no-cloning theorem), and measuring a qubit to check for errors destroys the superposition.
+      </p>
+      <p>
+        The key insight of quantum error correction, discovered by Shor (1995) and Steane (1996), is that errors can be detected without measuring the logical qubit. By encoding one logical qubit in multiple physical qubits in an entangled way, it is possible to measure syndrome operators &mdash; collective observables that detect whether an error has occurred and what type &mdash; without revealing anything about the logical state. The syndrome measurement collapses the state to one with a definite error, which can then be corrected.
+      </p>
+      <p>
+        The simplest quantum error correcting code is the three-qubit bit flip code. The logical qubit |0&rang;<sub>L</sub> = |000&rang; and |1&rang;<sub>L</sub> = |111&rang;. A bit flip error on any one physical qubit can be detected by measuring the parities Z<sub>1</sub>Z<sub>2</sub> and Z<sub>2</sub>Z<sub>3</sub> (without measuring individual Z<sub>i</sub>), identifying which qubit was flipped. However, this code cannot correct phase flip errors.
+      </p>
+      <p>
+        The surface code is currently the most promising large-scale quantum error correction approach. It encodes one logical qubit in a two-dimensional array of d &times; d physical qubits (for a distance-d code), where d is the code distance. The surface code can correct up to &lfloor;(d&minus;1)/2&rfloor; errors in either X or Z type, and its threshold error rate (below which the logical error rate decreases as d increases) is approximately 1%, one of the highest thresholds of any known code. For a logical error rate below 10<sup>&minus;15</sup> using physical qubits with 0.1% error rate, a surface code with d &asymp; 17 (requiring about 1,000 physical qubits per logical qubit) would suffice. A fault-tolerant quantum computer running Shor's algorithm on 2048-bit numbers would require roughly 4 million physical qubits with current estimates.
+      </p>
+      <p>
+        Topological quantum error correction, exemplified by Kitaev's toric code (the periodic boundary condition version of the surface code), encodes quantum information in non-local topological degrees of freedom of a many-body quantum system. The advantage of topological codes is that local perturbations cannot cause logical errors &mdash; errors must be correlated over a length scale proportional to the system size to cause a logical failure. This makes topological codes naturally resistant to local noise. Anyonic systems (two-dimensional systems with non-Abelian anyonic excitations, such as fractional quantum Hall states) could implement topological quantum computation intrinsically, but have not yet been realized at scale.
+      </p>
+
+      <h2 id="superconducting">Superconducting Qubits</h2>
+      <p>
+        Superconducting qubits are currently the leading platform for quantum computing in terms of qubit count and gate fidelity. They are engineered quantum circuits operating at millikelvin temperatures (typically 10-20 mK), in which quantum information is encoded in quantized energy levels of microwave-frequency oscillators made from superconducting materials (typically aluminum or niobium). The Josephson junction &mdash; a thin insulating barrier between two superconductors &mdash; provides the crucial nonlinearity that makes the circuit anharmonic and allows two specific energy levels to be addressed as a qubit.
+      </p>
+      <p>
+        The transmon qubit, the most widely used design, is a superconducting LC circuit with a Josephson junction shunted by a large capacitance. The Hamiltonian of the transmon is H = 4E<sub>C</sub>(n&minus;n<sub>g</sub>)<sup>2</sup> &minus; E<sub>J</sub>cos(&phi;), where E<sub>C</sub> is the charging energy, E<sub>J</sub> is the Josephson energy, n is the Cooper pair number operator, and &phi; is the superconducting phase. The two lowest energy levels form the qubit, with a transition frequency of 4-8 GHz. Transmon qubits have T<sub>1</sub> and T<sub>2</sub> times typically in the range of 10-500 microseconds, and two-qubit gate fidelities exceeding 99.5% have been demonstrated.
+      </p>
+      <p>
+        Google, IBM, and many other companies and research groups have built superconducting quantum processors with increasing qubit counts. IBM's Eagle (2021, 127 qubits), Osprey (2022, 433 qubits), Condor (2023, 1121 qubits), and Heron processors represent the rapid scaling of this platform. Google's Sycamore processor demonstrated "quantum supremacy" (now termed "quantum advantage") in 2019 by sampling from the output distribution of a random circuit in 200 seconds, a task claimed to require 10,000 years on a classical supercomputer (though subsequent work has narrowed the estimated classical simulation time significantly). The main challenges for superconducting qubits are the need for cryogenic cooling to millikelvin temperatures and relatively short coherence times compared to trapped ion systems.
+      </p>
+
+      <h2 id="trapped-ion">Trapped Ion Quantum Computers</h2>
+      <p>
+        Trapped ion quantum computers encode qubits in the internal electronic states of individual atomic ions (typically Ca<sup>+</sup>, Ba<sup>+</sup>, Yb<sup>+</sup>, or Be<sup>+</sup>) held in electromagnetic traps (Paul traps or Penning traps). Laser pulses or microwave radiation address individual ions and implement single-qubit gates. Two-qubit gates are implemented via the shared motional modes (phonons) of the ion chain, which mediate an effective interaction between distant ions. All-to-all connectivity between qubits in the same trap is a major advantage over superconducting architectures with nearest-neighbor connectivity.
+      </p>
+      <p>
+        Trapped ions offer the highest gate fidelities and longest coherence times of any current qubit technology. Single-qubit gate fidelities exceed 99.99%, two-qubit gate fidelities exceed 99.9%, and coherence times can reach tens of seconds (or even minutes for nuclear spin qubits). The main disadvantages are slower gate speeds (gates take microseconds compared to nanoseconds for superconducting qubits) and challenges with scaling to large qubit numbers, since long ion chains become difficult to control.
+      </p>
+      <p>
+        Strategies for scaling trapped ion systems include modular architectures with ion shuttling between different trap zones (trapped ion quantum charge-coupled devices, QCCD) and photonic interconnects between separate ion trap modules. IonQ and Quantinuum (formerly Honeywell Quantum Solutions) are the leading commercial trapped ion quantum computing companies. Quantinuum's H-series processors hold the record for highest quantum volume (a benchmark measuring the quality of quantum operations), and have demonstrated logical qubit operations with error rates below the physical qubit error rate using quantum error correction.
+      </p>
+
+      <h2 id="photonic">Photonic Quantum Computing</h2>
+      <p>
+        Photonic quantum computing uses photons &mdash; individual quanta of light &mdash; as qubits. Photonic qubits can be encoded in various degrees of freedom: polarization (horizontal/vertical), path (two optical fiber modes), time-bin (early/late pulse), or orbital angular momentum. Photons are natural carriers of quantum information because they travel at the speed of light, interact weakly with the environment (long coherence times), and can be guided over long distances in optical fibers.
+      </p>
+      <p>
+        The main challenge for photonic quantum computing is that photons do not naturally interact with each other, making two-qubit entangling gates difficult. The Knill-Laflamme-Milburn (KLM) protocol (2001) showed that scalable quantum computation is possible using only linear optics (beam splitters, phase shifters, mirrors), single-photon sources, and photon-number-resolving detectors, with ancilla photons and measurement-based feedforward. However, KLM requires resources that scale polynomially with circuit depth, making it impractical as stated.
+      </p>
+      <p>
+        Modern photonic approaches use continuous-variable encoding (encoding information in quadratures of the electromagnetic field, similar to analog computation) or measurement-based computation with Gaussian boson sampling as a resource state. PsiQuantum aims to build a fault-tolerant photonic quantum computer using silicon photonics fabricated with standard semiconductor manufacturing processes. Xanadu's Borealis photonic processor demonstrated quantum computational advantage in Gaussian boson sampling in 2022. The room-temperature (or near-room-temperature) operation and compatibility with semiconductor fabrication make photonic qubits attractive for large-scale integration, despite the challenges of photon generation, loss, and measurement.
+      </p>
+
+      <h2 id="quantum-advantage">Quantum Advantage and Applications</h2>
+      <p>
+        Quantum advantage (or quantum supremacy) refers to the regime where a quantum computer solves a computational task faster than any classical computer. The first claimed demonstrations of quantum advantage used sampling problems: measuring the output distribution of random quantum circuits (Google, 2019) or Gaussian boson sampling (Xanadu, 2022). While these demonstrations were criticized because classical simulation has since been improved, they established that quantum devices can produce outputs that challenge classical simulation.
+      </p>
+      <p>
+        The most promising near-term applications for quantum computers are in quantum simulation &mdash; simulating quantum systems that are classically intractable. Feynman's original motivation for quantum computing was the simulation of quantum chemistry: computing molecular energies, reaction rates, and material properties that require solving the many-body Schr&ouml;dinger equation. Classically, the resources required scale exponentially with system size; quantum algorithms can simulate quantum systems with polynomial overhead in principle.
+      </p>
+      <p>
+        Variational Quantum Eigensolvers (VQE) and Quantum Approximate Optimization Algorithms (QAOA) are near-term hybrid quantum-classical algorithms designed for current noisy quantum hardware. VQE prepares a parameterized quantum state, measures its energy, and uses classical optimization to adjust the parameters to minimize the energy. Applications include computing ground state energies for quantum chemistry (potentially relevant for drug discovery and materials design) and optimization problems relevant to finance and logistics.
+      </p>
+      <p>
+        Quantum machine learning algorithms have been proposed that claim exponential speedups for certain machine learning tasks, including quantum principal component analysis, quantum support vector machines, and quantum neural networks. However, careful analysis has shown that many claimed speedups assume quantum random access memory (QRAM) and have significant classical caveats. The actual practical advantage of quantum machine learning algorithms remains a subject of active research and debate, with some proposed speedups appearing to vanish when properly accounting for classical algorithmic improvements.
+      </p>
+
+      <h2 id="see-also">See Also</h2>
+      <ul class="see-also-list">
+        <li><a href="quantum-mechanics.html">Quantum Mechanics</a></li>
+        <li><a href="quantum-entanglement.html">Quantum Entanglement</a></li>
+        <li><a href="schrodinger-equation.html">Schr&ouml;dinger Equation</a></li>
+        <li><a href="uncertainty-principle.html">Uncertainty Principle</a></li>
+        <li><a href="quantum-tunneling.html">Quantum Tunneling</a></li>
+        <li><a href="quantum-field-theory.html">Quantum Field Theory</a></li>
+        <li><a href="wave-particle-duality.html">Wave-Particle Duality</a></li>
+        <li><a href="particle-physics.html">Particle Physics</a></li>
+      </ul>
+
+      <h2 id="references">References</h2>
+      <div class="references">
+        <p>Shor, P.W. (1994). "Algorithms for Quantum Computation: Discrete Logarithms and Factoring." <em>Proceedings of the 35th Annual Symposium on Foundations of Computer Science</em>: 124&ndash;134.</p>
+        <p>Grover, L.K. (1996). "A Fast Quantum Mechanical Algorithm for Database Search." <em>Proceedings of the 28th Annual ACM Symposium on Theory of Computing</em>: 212&ndash;219.</p>
+        <p>Feynman, R.P. (1982). "Simulating Physics with Computers." <em>International Journal of Theoretical Physics</em> 21(6&ndash;7): 467&ndash;488.</p>
+        <p>Nielsen, M.A. &amp; Chuang, I.L. (2010). <em>Quantum Computation and Quantum Information</em>. Cambridge University Press.</p>
+        <p>Preskill, J. (2018). "Quantum Computing in the NISQ Era and Beyond." <em>Quantum</em> 2: 79.</p>
+        <p>Arute, F. et al. (2019). "Quantum supremacy using a programmable superconducting processor." <em>Nature</em> 574: 505&ndash;510.</p>
+        <p>Kitaev, A.Yu. (2003). "Fault-tolerant quantum computation by anyons." <em>Annals of Physics</em> 303(1): 2&ndash;30.</p>
+        <p>Fowler, A.M. et al. (2012). "Surface codes: Towards practical large-scale quantum computation." <em>Physical Review A</em> 86: 032324.</p>
+        <p>Deutsch, D. (1985). "Quantum Theory, the Church-Turing Principle and the Universal Quantum Computer." <em>Proceedings of the Royal Society A</em> 400(1818): 97&ndash;117.</p>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Physics Wiki &mdash; A static educational resource. Content is for informational purposes only.
+  </footer>
+
+</body>
+</html>
